@@ -12,7 +12,7 @@
   <meta property="og:description" content="Bespoke workflow and micro-ERP systems, built by a marketer with 9+ years of digital marketing experience.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261213">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261218">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,130 +43,119 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">Portfolio and CV</span>
-            <h1>Marketer by background; <em>builder by instinct.</em></h1>
-            <p class="lead">When I see a problem, my mind goes into overdrive looking for a solution. I build it in my head first, frame the whole thing, put it on paper, and only then start building.</p>
-            <div class="cta-row">
-              <a class="btn btn-primary" href="/builds/">Explore Builds</a>
-              <a class="textlink" href="/Arshadh-Haroon-CV.pdf" download>Download CV (PDF)</a>
-            </div>
+    <div class="wrap bento-page">
+
+      <section class="bento" aria-label="Introduction">
+        <div class="tile t-name span-3 row-2 reveal">
+          <span class="eyebrow">Portfolio and CV</span>
+          <h1>Marketer by background; <em>builder by instinct.</em></h1>
+          <p class="lead">When I see a problem, my mind goes into overdrive looking for a solution. I build it in my head first, frame the whole thing, put it on paper, and only then start building.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/builds/">Explore Builds</a>
+            <a class="textlink" href="/about/">About me</a>
           </div>
         </div>
-        <dl class="stats">
-          <div><dt>9+</dt><dd>Years in digital marketing</dd></div>
-          <div><dt>1.2</dt><dd>Years in European B2B outbound</dd></div>
-          <div><dt>147%</dt><dd>Organic traffic growth through SEO</dd></div>
-        </dl>
-        <p class="hero-sub">I have 9+ years in digital marketing and 1.2 years in European B2B outbound. I also design bespoke workflow and micro-ERP systems that replace the spreadsheets small businesses run on.</p>
-      </div>
-    </section>
+        <div class="tile t-stat reveal"><b>9+</b><span>Years in digital marketing</span></div>
+        <div class="tile t-stat reveal"><b>1.2</b><span>Years in European B2B outbound</span></div>
+        <div class="tile t-stat t-dark reveal"><b>147%</b><span>Organic traffic growth through SEO</span></div>
+        <div class="tile t-text span-2 reveal"><span class="tile-label">The short version</span><p>I have 9+ years in digital marketing and 1.2 years in European B2B outbound. I also design bespoke workflow and micro-ERP systems that replace the spreadsheets small businesses run on.</p></div>
+        <a class="tile t-cta reveal" href="/Arshadh-Haroon-CV.pdf" download><span class="tile-label">Curriculum vitae</span><strong>Download CV</strong><span class="arrow" aria-hidden="true">&darr;</span><span class="sr">(PDF)</span></a>
+      </section>
 
-    <section aria-labelledby="map-title">
-      <div class="wrap">
-        <div class="section-head">
+      <section class="bento" aria-labelledby="map-title">
+        <div class="tile span-4 t-map">
           <span class="eyebrow">How I got here</span>
           <h2 id="map-title">Every place I worked added a branch</h2>
           <p class="lead">Each branch is a place I worked. The small nodes are the skills I picked up there, coloured by specialization. A node shared by two branches is a skill that carried over, and the blue dashed lines show where an old skill became something I build today.</p>
+          <div class="skillmap-wrap" id="skillmap"></div>
+          <div class="skillmap-info" id="skillmap-info" aria-live="polite">Select a node to see how it connects. Drag any node to move it.</div>
+          <ul class="legend"><li><span class="dot c-ops"></span>Operations and finance</li><li><span class="dot c-brand"></span>Brand and content</li><li><span class="dot c-growth"></span>Paid media, SEO and analytics</li><li><span class="dot c-outbound"></span>Outbound and partnerships</li><li><span class="dot c-design"></span>Design and video</li><li><span class="dot c-build"></span>Building</li></ul>
+          <script type="application/json" id="skillmap-data">{"branches":[{"id":"R","l1":"RIZNA","l2":"CATERERS","rad":9,"name":"Rizna Caterers","role":"my father's catering business"},{"id":"U","l1":"UNIXPO","l2":"HOLDINGS","rad":11,"name":"Unixpo Holdings","role":"first job, a holding company in real estate, exports and jewellery"},{"id":"H","l1":"HARDY","l2":"JAMES","rad":13,"name":"Hardy James","role":"Head of Marketing, 2015 to 2021"},{"id":"D","l1":"DWELL","l2":"ONE","rad":15,"name":"Dwell One","role":"Marketing Manager, 2021 to 2025"},{"id":"Q","l1":"QUARD","l2":"INTERNATIONAL","rad":17,"name":"Quard International","role":"Digital Marketing Manager, 2025"},{"id":"N","l1":"NATURE","l2":"PRESERVE","rad":19,"name":"Nature Preserve","role":"Marketing Specialist, 2025 to now"},{"id":"F","l1":"FREELANCE","l2":"WORK","rad":20,"name":"Freelance","role":"freelance client work"},{"id":"B","l1":"NOW","l2":"BUILDING","rad":22,"name":"Now, building","role":"systems and automation I design today"}],"leaves":[{"id":"cash","label":"Cashflow management","cat":"ops","owners":"RU"},{"id":"inv","label":"Inventory","cat":"ops","owners":"RU"},{"id":"final","label":"Final accounts","cat":"ops","owners":"U"},{"id":"multi","label":"Multi-channel campaigns","cat":"brand","owners":"H"},{"id":"offplan","label":"Off-plan launches","cat":"brand","owners":"H"},{"id":"roi","label":"ROI tracking","cat":"growth","owners":"H"},{"id":"broch","label":"Brochures and decks","cat":"brand","owners":"HD"},{"id":"seo","label":"SEO and link building","cat":"growth","owners":"D"},{"id":"emb","label":"Embassy partnerships","cat":"outbound","owners":"D"},{"id":"leads","label":"30+ leads a month","cat":"outbound","owners":"D"},{"id":"hub","label":"HubSpot pipeline","cat":"outbound","owners":"D"},{"id":"ppc","label":"PPC","cat":"growth","owners":"DQ"},{"id":"ana","label":"Analytics and reporting","cat":"growth","owners":"DQ"},{"id":"ads","label":"Meta, Google, LinkedIn ads","cat":"growth","owners":"Q"},{"id":"social","label":"Social selling","cat":"outbound","owners":"Q"},{"id":"li","label":"LinkedIn outreach","cat":"outbound","owners":"QN"},{"id":"email","label":"Email sequences","cat":"outbound","owners":"N"},{"id":"icp","label":"ICP targeting","cat":"outbound","owners":"N"},{"id":"cold","label":"Cold calling","cat":"outbound","owners":"N"},{"id":"prosp","label":"Prospect research","cat":"outbound","owners":"N"},{"id":"ai","label":"AI workflows","cat":"build","owners":"B"},{"id":"skills","label":"Claude skills","cat":"build","owners":"B"},{"id":"cf","label":"Cloudflare Workers and D1","cat":"build","owners":"B"},{"id":"stock","label":"Stock app (in progress)","cat":"build","owners":"B"},{"id":"erp","label":"Micro-ERP systems","cat":"build","owners":"B"},{"id":"rep","label":"Automated reports","cat":"build","owners":"B"},{"id":"design","label":"Graphic design","cat":"design","owners":"F"},{"id":"motion","label":"Motion graphics","cat":"design","owners":"FB"},{"id":"vedit","label":"Video editing","cat":"design","owners":"F"},{"id":"smm","label":"Social media marketing","cat":"brand","owners":"F"},{"id":"fads","label":"Paid ads","cat":"growth","owners":"F"}],"chords":[["stock","inv","build"],["erp","final","build"],["erp","cash","build"],["rep","ana","build"],["design","broch","green"],["fads","ppc","green"],["roi","ana","green"]],"cats":{"ops":"Operations and finance","brand":"Brand and content","growth":"Paid media, SEO and analytics","outbound":"Outbound and partnerships","design":"Design and video","build":"Building"}}</script>
         </div>
-        <div class="skillmap-wrap" id="skillmap"></div>
-        <div class="skillmap-info" id="skillmap-info" aria-live="polite">Select a node to see how it connects. Drag any node to move it.</div>
-        <ul class="legend"><li><span class="dot c-ops"></span>Operations and finance</li><li><span class="dot c-brand"></span>Brand and content</li><li><span class="dot c-growth"></span>Paid media, SEO and analytics</li><li><span class="dot c-outbound"></span>Outbound and partnerships</li><li><span class="dot c-design"></span>Design and video</li><li><span class="dot c-build"></span>Building</li></ul>
-        <script type="application/json" id="skillmap-data">{"branches":[{"id":"R","l1":"RIZNA","l2":"CATERERS","rad":9,"name":"Rizna Caterers","role":"my father's catering business"},{"id":"U","l1":"UNIXPO","l2":"HOLDINGS","rad":11,"name":"Unixpo Holdings","role":"first job, a holding company in real estate, exports and jewellery"},{"id":"H","l1":"HARDY","l2":"JAMES","rad":13,"name":"Hardy James","role":"Head of Marketing, 2015 to 2021"},{"id":"D","l1":"DWELL","l2":"ONE","rad":15,"name":"Dwell One","role":"Marketing Manager, 2021 to 2025"},{"id":"Q","l1":"QUARD","l2":"INTERNATIONAL","rad":17,"name":"Quard International","role":"Digital Marketing Manager, 2025"},{"id":"N","l1":"NATURE","l2":"PRESERVE","rad":19,"name":"Nature Preserve","role":"Marketing Specialist, 2025 to now"},{"id":"F","l1":"FREELANCE","l2":"WORK","rad":20,"name":"Freelance","role":"freelance client work"},{"id":"B","l1":"NOW","l2":"BUILDING","rad":22,"name":"Now, building","role":"systems and automation I design today"}],"leaves":[{"id":"cash","label":"Cashflow management","cat":"ops","owners":"RU"},{"id":"inv","label":"Inventory","cat":"ops","owners":"RU"},{"id":"final","label":"Final accounts","cat":"ops","owners":"U"},{"id":"multi","label":"Multi-channel campaigns","cat":"brand","owners":"H"},{"id":"offplan","label":"Off-plan launches","cat":"brand","owners":"H"},{"id":"roi","label":"ROI tracking","cat":"growth","owners":"H"},{"id":"broch","label":"Brochures and decks","cat":"brand","owners":"HD"},{"id":"seo","label":"SEO and link building","cat":"growth","owners":"D"},{"id":"emb","label":"Embassy partnerships","cat":"outbound","owners":"D"},{"id":"leads","label":"30+ leads a month","cat":"outbound","owners":"D"},{"id":"hub","label":"HubSpot pipeline","cat":"outbound","owners":"D"},{"id":"ppc","label":"PPC","cat":"growth","owners":"DQ"},{"id":"ana","label":"Analytics and reporting","cat":"growth","owners":"DQ"},{"id":"ads","label":"Meta, Google, LinkedIn ads","cat":"growth","owners":"Q"},{"id":"social","label":"Social selling","cat":"outbound","owners":"Q"},{"id":"li","label":"LinkedIn outreach","cat":"outbound","owners":"QN"},{"id":"email","label":"Email sequences","cat":"outbound","owners":"N"},{"id":"icp","label":"ICP targeting","cat":"outbound","owners":"N"},{"id":"cold","label":"Cold calling","cat":"outbound","owners":"N"},{"id":"prosp","label":"Prospect research","cat":"outbound","owners":"N"},{"id":"ai","label":"AI workflows","cat":"build","owners":"B"},{"id":"skills","label":"Claude skills","cat":"build","owners":"B"},{"id":"cf","label":"Cloudflare Workers and D1","cat":"build","owners":"B"},{"id":"stock","label":"Stock app (in progress)","cat":"build","owners":"B"},{"id":"erp","label":"Micro-ERP systems","cat":"build","owners":"B"},{"id":"rep","label":"Automated reports","cat":"build","owners":"B"},{"id":"design","label":"Graphic design","cat":"design","owners":"F"},{"id":"motion","label":"Motion graphics","cat":"design","owners":"FB"},{"id":"vedit","label":"Video editing","cat":"design","owners":"F"},{"id":"smm","label":"Social media marketing","cat":"brand","owners":"F"},{"id":"fads","label":"Paid ads","cat":"growth","owners":"F"}],"chords":[["stock","inv","build"],["erp","final","build"],["erp","cash","build"],["rep","ana","build"],["design","broch","green"],["fads","ppc","green"],["roi","ana","green"]],"cats":{"ops":"Operations and finance","brand":"Brand and content","growth":"Paid media, SEO and analytics","outbound":"Outbound and partnerships","design":"Design and video","build":"Building"}}</script>
-      </div>
-    </section>
+      </section>
 
-    <section aria-labelledby="ba-title">
-      <div class="wrap">
-        <div class="section-head">
+      <section class="bento" aria-labelledby="ba-title">
+        <div class="tile span-2 t-head reveal">
           <span class="eyebrow">Before vs. after</span>
           <h2 id="ba-title">Manual spreadsheets compared with a bespoke system</h2>
           <p class="lead">Toggle to compare how a small operation runs by hand with how it runs on a bespoke system.</p>
         </div>
-        <div class="ba" data-ba>
-          <div class="ba-controls" role="group" aria-label="Compare operations">
-            <button type="button" data-mode="before" aria-pressed="true">Before: manual spreadsheets</button>
-            <button type="button" data-mode="after" aria-pressed="false">After: bespoke systems</button>
-          </div>
-          <div class="ba-panel" data-panel="before">
-            <h3>Manual SME spreadsheets and operations</h3>
-            <ul>
-              <li>Stock counts live in shared sheets that drift out of date.</li>
-              <li>Deliveries are tracked by phone calls and messages.</li>
-              <li>Reports are rebuilt by hand at the end of every month.</li>
-              <li>Weak connectivity on site means data gets entered twice, later.</li>
-            </ul>
-          </div>
-          <div class="ba-panel" data-panel="after" hidden>
-            <h3>Bespoke Cloudflare and automation systems</h3>
-            <ul>
-              <li>Offline-first apps record stock on the phone and sync when online.</li>
-              <li>Fleet positions show on a live map using phones the team already owns.</li>
-              <li>Reports and alerts are generated automatically from one database.</li>
-              <li>Low running cost, because the stack is lightweight and edge-hosted.</li>
-            </ul>
+        <div class="tile span-2 t-ba reveal">
+          <div class="ba" data-ba>
+            <div class="ba-controls" role="group" aria-label="Compare operations">
+              <button type="button" data-mode="before" aria-pressed="true">Before: manual spreadsheets</button>
+              <button type="button" data-mode="after" aria-pressed="false">After: bespoke systems</button>
+            </div>
+            <div class="ba-panel" data-panel="before">
+              <h3>Manual SME spreadsheets and operations</h3>
+              <ul>
+                <li>Stock counts live in shared sheets that drift out of date.</li>
+                <li>Deliveries are tracked by phone calls and messages.</li>
+                <li>Reports are rebuilt by hand at the end of every month.</li>
+                <li>Weak connectivity on site means data gets entered twice, later.</li>
+              </ul>
+            </div>
+            <div class="ba-panel" data-panel="after" hidden>
+              <h3>Bespoke Cloudflare and automation systems</h3>
+              <ul>
+                <li>Offline-first apps record stock on the phone and sync when online.</li>
+                <li>Fleet positions show on a live map using phones the team already owns.</li>
+                <li>Reports and alerts are generated automatically from one database.</li>
+                <li>Low running cost, because the stack is lightweight and edge-hosted.</li>
+              </ul>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section aria-labelledby="feat-title">
-      <div class="wrap">
-        <div class="section-head">
+      <section class="bento" aria-labelledby="feat-title">
+        <div class="tile span-4 t-head reveal">
           <span class="eyebrow">Currently building</span>
           <h2 id="feat-title">Systems I am building around real operational problems</h2>
         </div>
-        <div class="grid cols-2">
-          <article class="card reveal">
-            <span class="tag status">In progress</span><span class="tag">PWA</span><span class="tag">Cloudflare D1</span>
-            <h3>Offline-First Mobile Inventory PWA</h3>
-            <p>Stock management that keeps working with no signal, then syncs to the cloud.</p>
-            <a class="more" href="/builds/">See the plan &rarr;</a>
-          </article>
-          <article class="card reveal">
-            <span class="tag status">In progress</span><span class="tag">Traccar</span><span class="tag">MapLibre</span>
-            <h3>Zero-Hardware Fleet and Delivery Tracker</h3>
-            <p>Live vehicle tracking from ordinary phones, with no GPS devices to buy.</p>
-            <a class="more" href="/builds/">See the plan &rarr;</a>
-          </article>
-        </div>
-      </div>
-    </section>
+        <article class="tile span-2 t-build reveal">
+          <div><span class="tag status">In progress</span><span class="tag">PWA</span><span class="tag">Cloudflare D1</span></div>
+          <h3>Offline-First Mobile Inventory PWA</h3>
+          <p>Stock management that keeps working with no signal, then syncs to the cloud.</p>
+          <a class="more" href="/builds/">See the plan &rarr;</a>
+        </article>
+        <article class="tile span-2 t-build t-blue reveal">
+          <div><span class="tag status">In progress</span><span class="tag">Traccar</span><span class="tag">MapLibre</span></div>
+          <h3>Zero-Hardware Fleet and Delivery Tracker</h3>
+          <p>Live vehicle tracking from ordinary phones, with no GPS devices to buy.</p>
+          <a class="more" href="/builds/">See the plan &rarr;</a>
+        </article>
+      </section>
 
-    <section class="invert" aria-labelledby="career-title">
-      <div class="wrap">
-        <div class="section-head">
+      <section class="bento" aria-labelledby="career-title">
+        <div class="tile span-4 t-head reveal">
           <span class="eyebrow">Career snapshot</span>
           <h2 id="career-title">Four senior roles</h2>
         </div>
-        <div class="prose">
-          <div class="role reveal">
-            <h3>Nature Preserve ApS</h3>
-            <span class="meta">Marketing Specialist, Oct 2025 to present</span>
-            <p>Owned outbound lead generation end to end for a climate tech SaaS launch: email sequencing, LinkedIn outreach, cold calling and ICP-driven prospecting.</p>
-          </div>
-          <div class="role reveal">
-            <h3>Dwell One (Pvt) Ltd</h3>
-            <span class="meta">Marketing Manager, Aug 2021 to Mar 2025</span>
-            <p>Grew organic traffic by <span class="stat">147%</span> in 6 months at a luxury real estate agency, through on-page SEO and link building, alongside PPC and embassy partnerships.</p>
-          </div>
-          <div class="role reveal">
-            <h3>Quard International</h3>
-            <span class="meta">Digital Marketing Manager, Mar 2025 to Oct 2025</span>
-            <p>Owned digital strategy and PPC across Meta, Google and LinkedIn for an IT staffing provider, and built a LinkedIn-led outbound pipeline.</p>
-          </div>
-          <div class="role reveal">
-            <h3>Hardy James (Pvt) Ltd</h3>
-            <span class="meta">Head of Marketing, Nov 2015 to Aug 2021</span>
-            <p>Built and ran multi-channel marketing and outbound lead generation for condominium and off-plan launches at a luxury real estate agency, tracking ROI and designing the sales collateral.</p>
-          </div>
+        <div class="tile t-role span-2 row-2 t-dark reveal">
+          <span class="meta">Marketing Specialist, Oct 2025 to present</span>
+          <h3>Nature Preserve ApS</h3>
+          <p>Owned outbound lead generation end to end for a climate tech SaaS launch: email sequencing, LinkedIn outreach, cold calling and ICP-driven prospecting.</p>
         </div>
-        <p style="margin-top:1.5rem"><a href="/about/">Read the full story &rarr;</a></p>
-      </div>
-    </section>
+        <div class="tile t-role span-2 reveal">
+          <span class="meta">Marketing Manager, Aug 2021 to Mar 2025</span>
+          <h3>Dwell One (Pvt) Ltd</h3>
+          <p>Grew organic traffic by <span class="stat">147%</span> in 6 months at a luxury real estate agency, through on-page SEO and link building, alongside PPC and embassy partnerships.</p>
+        </div>
+        <div class="tile t-role reveal">
+          <span class="meta">Digital Marketing Manager, Mar to Oct 2025</span>
+          <h3>Quard International</h3>
+          <p>Owned digital strategy and PPC across Meta, Google and LinkedIn for an IT staffing provider, and built a LinkedIn-led outbound pipeline.</p>
+        </div>
+        <div class="tile t-role reveal">
+          <span class="meta">Head of Marketing, Nov 2015 to Aug 2021</span>
+          <h3>Hardy James (Pvt) Ltd</h3>
+          <p>Built and ran multi-channel marketing and outbound lead generation for off-plan launches, tracking ROI and designing the sales collateral.</p>
+        </div>
+        <a class="tile span-4 t-more reveal" href="/about/"><span>Read the full story</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </section>
+
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -180,7 +169,7 @@
       </ul>
     </div>
   </footer>
-  <script src="/assets/js/main.js?v=20261213" defer></script>
-  <script src="/assets/js/skillmap.js?v=20261213" defer></script>
+  <script src="/assets/js/main.js?v=20261218" defer></script>
+  <script src="/assets/js/skillmap.js?v=20261218" defer></script>
 </body>
 </html>
