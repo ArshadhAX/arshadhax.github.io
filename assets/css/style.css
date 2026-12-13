@@ -225,3 +225,5 @@ section { padding: 4.5rem 0; }
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.in { opacity: 1; transform: none; }
 .card.reveal.in:hover { transform: translateY(-3px); }
+
+.tag.status { background: var(--tint); color: var(--accent-dark); border-color: var(--accent); font-weight: 600; }

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Builds: Bespoke Systems | Arshadh Haroon</title>
-  <meta name="description" content="Architecture breakdowns of bespoke systems by Arshadh Haroon: an offline-first inventory PWA, a zero-hardware fleet tracker, an ad spend leak analyzer, and a B2B prospect scorer.">
+  <meta name="description" content="Two bespoke systems in progress by Arshadh Haroon: an offline-first inventory PWA and a zero-hardware fleet tracker.">
   <link rel="canonical" href="https://arshadhharoon.is-a.dev/builds/">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Builds: Bespoke Systems | Arshadh Haroon">
-  <meta property="og:description" content="Problem, stack and operational outcome for four bespoke systems.">
+  <meta property="og:description" content="Problem, planned stack and intended outcome for two bespoke systems in progress.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/builds/">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script type="application/ld+json">
@@ -44,61 +44,35 @@
       <div class="wrap">
         <span class="eyebrow">Bespoke systems</span>
         <h1>Builds</h1>
-        <p class="lead">Four systems, each started from a real operational problem. Every entry covers the problem, the stack, and the operational outcome. Demo videos and screenshots are placeholders until recorded.</p>
+        <p class="lead">Two systems I am currently building, each started from a real operational problem. None are finished yet. Every entry covers the problem, the planned stack and the intended outcome, and demos will be added as each one ships.</p>
       </div>
     </section>
 
     <div class="wrap builds">
       <article class="build" id="inventory-pwa">
         <div>
-          <span class="tag">Cloudflare D1</span><span class="tag">IndexedDB</span><span class="tag">PWA</span>
+          <span class="tag status">In progress</span><span class="tag">Cloudflare D1</span><span class="tag">IndexedDB</span><span class="tag">PWA</span>
           <h2>Offline-First Mobile Inventory PWA</h2>
           <dl>
             <div><dt>Problem</dt><dd>Stock rooms and delivery points often have poor signal, so cloud inventory tools stall and teams fall back to paper and spreadsheets.</dd></div>
-            <div><dt>Stack</dt><dd>Installable progressive web app, IndexedDB for local storage, a sync queue, Cloudflare Workers and Cloudflare D1 as the source of truth.</dd></div>
-            <div><dt>Operational outcome</dt><dd>Counts and movements are recorded on the phone with no signal, then sync automatically. One shared database replaces conflicting sheets.</dd></div>
+            <div><dt>Planned stack</dt><dd>Installable progressive web app, IndexedDB for local storage, a sync queue, Cloudflare Workers and Cloudflare D1 as the source of truth.</dd></div>
+            <div><dt>Intended outcome</dt><dd>Counts and movements will be recorded on the phone with no signal, then sync automatically. One shared database replaces conflicting sheets.</dd></div>
           </dl>
         </div>
-        <div class="frame-col"><div class="frame" role="img" aria-label="Placeholder for inventory app demo video">16:9 demo video or screenshot placeholder<br>Inventory PWA</div></div>
+        <div class="frame-col"><div class="frame" role="img" aria-label="Placeholder, coming soon: inventory app demo video">16:9 demo video or screenshot placeholder<br>Inventory PWA</div></div>
       </article>
 
       <article class="build" id="fleet-tracker">
         <div>
-          <span class="tag">Traccar Client</span><span class="tag">Cloudflare D1</span><span class="tag">MapLibre GL JS</span>
+          <span class="tag status">In progress</span><span class="tag">Traccar Client</span><span class="tag">Cloudflare D1</span><span class="tag">MapLibre GL JS</span>
           <h2>Zero-Hardware Fleet Tracker</h2>
           <dl>
             <div><dt>Problem</dt><dd>Small delivery fleets rarely justify the cost of dedicated GPS hardware and monthly tracking subscriptions.</dd></div>
-            <div><dt>Stack</dt><dd>Traccar Client on drivers' own phones posts positions to a Cloudflare Worker, stored in Cloudflare D1, and drawn live with MapLibre GL JS.</dd></div>
-            <div><dt>Operational outcome</dt><dd>Dispatchers see vehicle positions and delivery progress on one map, with no hardware purchase and very low running cost.</dd></div>
+            <div><dt>Planned stack</dt><dd>Traccar Client on drivers' own phones posts positions to a Cloudflare Worker, stored in Cloudflare D1, and drawn live with MapLibre GL JS.</dd></div>
+            <div><dt>Intended outcome</dt><dd>Dispatchers see vehicle positions and delivery progress on one map, with no hardware purchase and very low running cost.</dd></div>
           </dl>
         </div>
-        <div class="frame-col"><div class="frame" role="img" aria-label="Placeholder for fleet tracker demo video">16:9 demo video or screenshot placeholder<br>Fleet tracker map</div></div>
-      </article>
-
-      <article class="build" id="ad-spend-analyzer">
-        <div>
-          <span class="tag">Paid media</span><span class="tag">Analytics</span>
-          <h2>Paid Media Ad Spend Leak Analyzer</h2>
-          <dl>
-            <div><dt>Problem</dt><dd>Ad accounts spend on search terms, placements and audiences that never convert, and finding them by hand takes hours.</dd></div>
-            <div><dt>Stack</dt><dd>Exported campaign data is parsed and checked against rules for wasted spend, then summarised in a ranked report.</dd></div>
-            <div><dt>Operational outcome</dt><dd>A ranked list of leaks to pause or fix, so review time goes on decisions instead of data wrangling.</dd></div>
-          </dl>
-        </div>
-        <div class="frame-col"><div class="frame" role="img" aria-label="Placeholder for ad spend analyzer demo video">16:9 demo video or screenshot placeholder<br>Ad spend leak report</div></div>
-      </article>
-
-      <article class="build" id="prospect-scorer">
-        <div>
-          <span class="tag">B2B outbound</span><span class="tag">Data cleaning</span>
-          <h2>B2B Prospect Cleaner and ICP Scorer</h2>
-          <dl>
-            <div><dt>Problem</dt><dd>Raw prospect lists contain duplicates, bad formatting and poor fits, which wastes outbound effort and hurts deliverability.</dd></div>
-            <div><dt>Stack</dt><dd>List normalisation and de-duplication, then a scoring model against an ideal customer profile (ICP).</dd></div>
-            <div><dt>Operational outcome</dt><dd>Cleaner lists, scored and sorted so outreach goes to the best-fit accounts first.</dd></div>
-          </dl>
-        </div>
-        <div class="frame-col"><div class="frame" role="img" aria-label="Placeholder for prospect scorer demo video">16:9 demo video or screenshot placeholder<br>ICP scoring view</div></div>
+        <div class="frame-col"><div class="frame" role="img" aria-label="Placeholder, coming soon: fleet tracker demo video">16:9 demo video or screenshot placeholder<br>Fleet tracker map</div></div>
       </article>
     </div>
 
