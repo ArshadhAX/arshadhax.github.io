@@ -223,3 +223,26 @@ section { padding: 4.5rem 0; }
 .card.reveal.in:hover { transform: translateY(-3px); }
 
 .tag.status { background: var(--tint); color: var(--accent-dark); border-color: var(--accent); font-weight: 600; }
+
+/* About: detailed profile (collapsed by default) */
+.cv-detail { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.cv-detail summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: .25rem 1rem; align-items: center; padding: 1.25rem 1.5rem; }
+.cv-detail summary::-webkit-details-marker { display: none; }
+.cv-detail summary .eyebrow { grid-column: 1; margin: 0; }
+.cv-detail .cv-title { grid-column: 1; font-size: 1.2rem; font-weight: 700; color: var(--text); }
+.cv-detail .cv-hint { grid-column: 2; grid-row: 1 / span 2; font-family: var(--mono); font-size: .8rem; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: .3rem .9rem; }
+.cv-detail .cv-hint::before { content: "Show"; }
+.cv-detail[open] .cv-hint::before { content: "Hide"; }
+.cv-detail summary:hover .cv-hint { background: var(--tint); }
+.cv-detail summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cv-body { padding: 0 1.5rem 1.5rem; border-top: 1px solid var(--line); max-width: 760px; }
+.cv-body h3 { margin: 1.75rem 0 .6rem; font-size: 1rem; font-family: var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-dark); }
+.cv-body h4 { margin: 0 0 .15rem; font-size: 1.05rem; }
+.cv-body ul { margin: .5rem 0 0; padding-left: 1.2rem; color: var(--muted); }
+.cv-body li { margin-bottom: .45rem; }
+.cv-body p { color: var(--muted); }
+.cv-job { margin: 0 0 1.5rem; padding-left: 1rem; border-left: 2px solid var(--tint-line); }
+.cv-job .meta { display: block; font-family: var(--mono); font-size: .78rem; color: var(--muted); margin-bottom: .5rem; }
+.cv-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.cv-chips span { font-family: var(--mono); font-size: .72rem; color: var(--accent-dark); background: var(--tint); border: 1px solid var(--tint-line); padding: .2rem .6rem; border-radius: 999px; }
+.cv-dl { margin-top: 1.5rem; }
