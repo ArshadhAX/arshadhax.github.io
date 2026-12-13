@@ -246,3 +246,6 @@ section { padding: 4.5rem 0; }
 .cv-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
 .cv-chips span { font-family: var(--mono); font-size: .72rem; color: var(--accent-dark); background: var(--tint); border: 1px solid var(--tint-line); padding: .2rem .6rem; border-radius: 999px; }
 .cv-dl { margin-top: 1.5rem; }
+
+.hero .hero-copy .lead { margin-top: 1.25rem; }
+.hero-sub { color: var(--muted); max-width: 60ch; margin: 0; }
