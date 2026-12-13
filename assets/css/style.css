@@ -438,3 +438,14 @@ body:has(.bento-page) .site-footer { border-top: 2px solid #1b1a17; }
 .bento-page .eyebrow { color: #1b1a17; }
 .bento-page .t-dark .eyebrow { color: #8fdcae; }
 .bento-page .t-dark .eyebrow::before { background: #8fdcae; }
+
+/* Hero spacing fixes */
+.bento-page .t-name, .bento-page .t-page { border-bottom: 1.5px solid #1b1a17; }
+.bento-page .t-name h1, .bento-page .t-page h1 { margin-bottom: 1.5rem; }
+.bento-page .t-name .lead { line-height: 1.6; max-width: 52ch; }
+.bento-page .t-name .eyebrow { margin-bottom: 1.5rem; }
+.bento-page .t-name .cta-row { margin-top: 2rem; }
+.bento-page .t-stat { min-height: 180px; gap: 1.5rem; padding: 1.5rem 1.75rem; }
+.bento-page .t-stat span { line-height: 1.5; }
+.bento-page .t-cta { min-height: 180px; padding: 1.5rem 1.75rem; }
+.bento-page .t-text { padding: 1.5rem 1.75rem; }
