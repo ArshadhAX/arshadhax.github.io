@@ -252,3 +252,24 @@ section { padding: 4.5rem 0; }
 
 .hero .hero-copy .lead { margin-top: 1.25rem; }
 .hero-sub { color: var(--muted); max-width: 60ch; margin: 1.5rem 0 0; }
+
+/* Placeholder flowcharts */
+.flow { margin: 1.25rem auto 0; max-width: 760px; padding: 1rem; border: 1px solid var(--tint-line); border-radius: var(--radius); background: linear-gradient(135deg, var(--tint), var(--bg)); }
+.flow figcaption { margin-top: .6rem; text-align: center; font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+.fc { display: block; width: 100%; height: auto; }
+.flow-hint { display: none; }
+@media (max-width: 559px) {
+  .flow-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .flow-scroll .fc { min-width: 500px; }
+  .flow-hint { display: inline; }
+}
+.fc-step { fill: #fff; stroke: var(--accent); stroke-width: 1.4; }
+.fc-goal { fill: var(--accent); stroke: var(--accent-dark); stroke-width: 1.4; }
+.fc-t.fc-tw { fill: #fff; font-weight: 600; }
+.fc-dec { fill: #fff; stroke: var(--link); stroke-width: 1.4; }
+.fc-t { font-family: var(--sans); font-size: 11px; fill: var(--text); }
+.fc-edge { fill: none; stroke: var(--muted); stroke-width: 1.4; }
+.fc-dash { stroke-dasharray: 4 3; stroke: var(--link); }
+.fc-head { fill: var(--muted); }
+.fc-l { font-family: var(--mono); font-size: 9.5px; fill: var(--muted); }
+.fc-lane { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; fill: var(--accent); }
