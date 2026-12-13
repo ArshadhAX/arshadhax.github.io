@@ -248,4 +248,4 @@ section { padding: 4.5rem 0; }
 .cv-dl { margin-top: 1.5rem; }
 
 .hero .hero-copy .lead { margin-top: 1.25rem; }
-.hero-sub { color: var(--muted); max-width: 60ch; margin: 0; }
+.hero-sub { color: var(--muted); max-width: 60ch; margin: 1.5rem 0 0; }
