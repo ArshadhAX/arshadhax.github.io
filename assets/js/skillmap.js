@@ -65,7 +65,11 @@
   let lastW = 0;
   let resizeTimer = 0;
 
+  let curMobile = false;
+  const MOBILE_INFO = 'Tap a company to see the skills it added.';
+
   function build(w) {
+    curMobile = w < 760;
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
     root.textContent = '';
@@ -79,7 +83,7 @@
     const rBranch = mobile ? w * 0.2 : 175 * k;
     const rLeaf = mobile ? w * 0.4 : 255 * k;
     const fsLeaf = Math.max(11.5, 14 * Math.min(k, 1.05));
-    const fsBranch = mobile ? 9.5 : Math.max(10.5, 13 * Math.min(k, 1.05));
+    const fsBranch = mobile ? 7.5 : Math.max(10.5, 13 * Math.min(k, 1.05));
 
     const svg = mk('svg', {
       viewBox: `0 0 ${w} ${h}`,
@@ -151,9 +155,12 @@
       const aria = n.type === 'leaf'
         ? `${n.label}, ${catName[n.cat]}`
         : n.type === 'branch' ? `${n.label}, ${n.b.role}` : 'Arshadh, centre of the map';
-      const g = mk('g', { class: 'node ' + n.type, tabindex: 0, role: 'button', 'aria-label': aria }, gNodes);
+      const inert = mobile && n.type !== 'branch';
+      const g = inert
+        ? mk('g', { class: 'node ' + n.type + ' inert', 'aria-hidden': 'true' }, gNodes)
+        : mk('g', { class: 'node ' + n.type, tabindex: 0, role: 'button', 'aria-label': aria }, gNodes);
       n.g = g;
-      mk('circle', { r: Math.max(n.r + 8, mobile ? 15 : 14), class: 'hit' }, g);
+      mk('circle', { r: Math.max(n.r + 8, mobile ? 18 : 14), class: 'hit' }, g);
       n.c = mk('circle', {
         r: n.r,
         class: n.type === 'leaf' ? 'leaf c-' + n.cat : n.type === 'hub' ? 'hub' : 'branch' + (n.id === 'B' ? ' b-build' : ''),
@@ -164,7 +171,7 @@
         t.textContent = n.label;
         n.t.push(t);
       } else if (n.type === 'branch') {
-        const lines = mobile ? [n.b.l1] : [n.b.l1, n.b.l2];
+        const lines = [n.b.l1, n.b.l2];
         lines.forEach((txt) => {
           const t = mk('text', { class: 'm-branch', 'text-anchor': 'middle', style: `font-size:${fsBranch}px` }, g);
           t.textContent = txt;
@@ -203,20 +210,15 @@
       dx /= d;
       dy /= d;
       const ang = (Math.atan2(dy, dx) * 180) / Math.PI;
-      if (n.type === 'leaf' && mobile) {
-        // Phones: one short horizontal label for the selected node, kept inside the frame.
-        const half = (n.label.length * S.fsLeaf * 0.28) + 2;
-        const lx = Math.min(Math.max(n.x, half + 4), S.w - half - 4) - n.x;
-        const above = n.y > 34;
-        n.t[0].setAttribute('text-anchor', 'middle');
-        n.t[0].setAttribute('transform', `translate(${lx.toFixed(1)} ${(above ? -(n.r + 10) : n.r + 12).toFixed(1)})`);
-      } else if (n.type === 'leaf') {
+      if (n.type === 'leaf') {
         const flip = dx < 0;
         const off = n.r + 9;
         n.t[0].setAttribute('text-anchor', flip ? 'end' : 'start');
         n.t[0].setAttribute('transform', `translate(${(dx * off).toFixed(1)} ${(dy * off).toFixed(1)}) rotate(${(flip ? ang + 180 : ang).toFixed(1)})`);
       } else if (mobile) {
-        n.t[0].setAttribute('transform', `translate(0 ${(n.r + 11).toFixed(1)})`);
+        const up = hub.hy - n.hy > S.w * 0.18;
+        n.t[0].setAttribute('transform', `translate(0 ${(up ? -(n.r + 19) : n.r + 10).toFixed(1)})`);
+        n.t[1].setAttribute('transform', `translate(0 ${(up ? -(n.r + 10) : n.r + 19).toFixed(1)})`);
       } else {
         const back = n.r + 26 * k;
         const tx = -dx * back;
@@ -281,7 +283,7 @@
   const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
 
   /* ---------- selection and info card ---------- */
-  function setInfo(title, lines) {
+  function setInfo(title, lines, items) {
     if (!infoEl) return;
     infoEl.textContent = '';
     const s = document.createElement('strong');
@@ -291,9 +293,18 @@
       infoEl.appendChild(document.createElement('br'));
       infoEl.appendChild(document.createTextNode(ln));
     });
+    if (items && items.length) {
+      const ul = document.createElement('ul');
+      items.forEach((it) => {
+        const li = document.createElement('li');
+        li.textContent = it;
+        ul.appendChild(li);
+      });
+      infoEl.appendChild(ul);
+    }
   }
   function clearInfo() {
-    if (infoEl) infoEl.textContent = DEFAULT_INFO;
+    if (infoEl) infoEl.textContent = curMobile ? MOBILE_INFO : DEFAULT_INFO;
   }
 
   function describe(n) {
@@ -302,7 +313,8 @@
       setInfo('Arshadh Haroon', [`${D.branches.length} places and ${D.leaves.length} skills. Select any node to see how it connects.`]);
     } else if (n.type === 'branch') {
       const sk = D.leaves.filter((l) => l.owners.includes(n.id)).map((l) => l.label);
-      setInfo(n.b.name, [n.b.role, 'Skills: ' + sk.join(', ')]);
+      if (S.mobile) setInfo(n.b.name, [n.b.role], sk);
+      else setInfo(n.b.name, [n.b.role, 'Skills: ' + sk.join(', ')]);
     } else {
       const lines = ['Specialization: ' + D.cats[n.cat], 'Where: ' + names(n.l.owners)];
       const partners = (S.cadj[n.id] || []).map((c) => ({ ...c, node: S.byId[c.id] }));
@@ -326,12 +338,11 @@
     if (n.type === 'leaf') [...n.l.owners].forEach((o) => act.add(o));
     S.nodes.forEach((m) => {
       m.g.classList.toggle('dim', !act.has(m.id));
-      m.g.classList.toggle('show', m.type === 'leaf' && (S.mobile ? m.id === id : act.has(m.id)));
+      m.g.classList.toggle('show', m.type === 'leaf' && act.has(m.id));
     });
     S.links.forEach((l) => l.el.classList.toggle('dim', !(act.has(l.a.id) && act.has(l.b.id))));
     S.chords.forEach((c) => c.el.classList.toggle('dim', !(act.has(c.a.id) && act.has(c.b.id))));
     S.svg.classList.add('has-selection');
-    if (S.mobile && n.type === 'leaf') n.g.parentNode.appendChild(n.g);
     describe(n);
   }
   function clearSelection() {
@@ -352,6 +363,7 @@
       return { x: ((e.clientX - r.left) * S.w) / r.width, y: ((e.clientY - r.top) * S.h) / r.height };
     };
     nodes.forEach((n) => {
+      if (S.mobile && n.type !== 'branch') return;
       let start = null;
       n.g.addEventListener('pointerdown', (e) => {
         if (e.button) return;

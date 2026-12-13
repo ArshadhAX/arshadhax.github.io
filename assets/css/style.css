@@ -108,6 +108,7 @@ section { padding: 4.5rem 0; }
 .skillmap .dim { opacity: .14; }
 .skillmap .node { cursor: grab; touch-action: none; outline: none; }
 .skillmap .node.dragging { cursor: grabbing; }
+.skillmap .node.inert { pointer-events: none; cursor: default; }
 .skillmap .node .hit { fill: transparent; stroke: none; }
 .skillmap .node:focus-visible .leaf, .skillmap .node:focus-visible .branch, .skillmap .node:focus-visible .hub { stroke: var(--link); stroke-width: 3; }
 .skillmap .leaf { stroke-width: 1.5; }
@@ -126,9 +127,11 @@ section { padding: 4.5rem 0; }
 .skillmap .chord-build { fill: none; stroke: #2563eb; stroke-width: 1.5; stroke-dasharray: 4 5; opacity: .8; }
 .skillmap .chord-green { fill: none; stroke: var(--accent-mid); stroke-width: 1.5; stroke-dasharray: 4 5; opacity: .7; }
 .skillmap.mobile .m-leaf { display: none; }
-.skillmap.mobile .node.show .m-leaf { display: inline; }
+.skillmap.mobile .m-branch { letter-spacing: .02em; stroke-width: 3px; }
 .skillmap-info { margin: 1rem 0 0; padding: .9rem 1.1rem; min-height: 4.2rem; border: 1px solid var(--line); border-left: 3px solid var(--accent-mid); border-radius: var(--radius); background: var(--panel); color: var(--muted); font-size: .95rem; line-height: 1.5; }
 .skillmap-info strong { color: var(--text); }
+.skillmap-info ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.skillmap-info li { margin: .15rem 0; }
 .legend { list-style: none; margin: 1.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; font-family: var(--mono); font-size: .78rem; color: var(--muted); }
 .legend li { display: flex; align-items: center; gap: .5rem; }
 .legend .dot { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid; display: inline-block; }
