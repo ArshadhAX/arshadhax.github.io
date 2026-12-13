@@ -203,7 +203,14 @@
       dx /= d;
       dy /= d;
       const ang = (Math.atan2(dy, dx) * 180) / Math.PI;
-      if (n.type === 'leaf') {
+      if (n.type === 'leaf' && mobile) {
+        // Phones: one short horizontal label for the selected node, kept inside the frame.
+        const half = (n.label.length * S.fsLeaf * 0.28) + 2;
+        const lx = Math.min(Math.max(n.x, half + 4), S.w - half - 4) - n.x;
+        const above = n.y > 34;
+        n.t[0].setAttribute('text-anchor', 'middle');
+        n.t[0].setAttribute('transform', `translate(${lx.toFixed(1)} ${(above ? -(n.r + 10) : n.r + 12).toFixed(1)})`);
+      } else if (n.type === 'leaf') {
         const flip = dx < 0;
         const off = n.r + 9;
         n.t[0].setAttribute('text-anchor', flip ? 'end' : 'start');
@@ -319,11 +326,12 @@
     if (n.type === 'leaf') [...n.l.owners].forEach((o) => act.add(o));
     S.nodes.forEach((m) => {
       m.g.classList.toggle('dim', !act.has(m.id));
-      m.g.classList.toggle('show', m.type === 'leaf' && act.has(m.id));
+      m.g.classList.toggle('show', m.type === 'leaf' && (S.mobile ? m.id === id : act.has(m.id)));
     });
     S.links.forEach((l) => l.el.classList.toggle('dim', !(act.has(l.a.id) && act.has(l.b.id))));
     S.chords.forEach((c) => c.el.classList.toggle('dim', !(act.has(c.a.id) && act.has(c.b.id))));
     S.svg.classList.add('has-selection');
+    if (S.mobile && n.type === 'leaf') n.g.parentNode.appendChild(n.g);
     describe(n);
   }
   function clearSelection() {
