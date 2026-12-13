@@ -138,10 +138,6 @@ section { padding: 4.5rem 0; }
 .legend .dot.c-outbound { background: #2563eb; border-color: #1d4ed8; }
 .legend .dot.c-build { background: #bcd4fb; border-color: #2563eb; }
 .legend .dot.c-design { background: #1e3a8a; border-color: #1e3a8a; }
-.skilltext { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
-.skilltext summary { cursor: pointer; font-family: var(--mono); font-size: .8rem; color: var(--accent); }
-.skilllist { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .6rem; color: var(--muted); font-size: .95rem; }
-.skilllist strong { color: var(--text); }
 
 /* Stat strip */
 .stats { display: grid; gap: 1.5rem; grid-template-columns: repeat(3, 1fr); margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }

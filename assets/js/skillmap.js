@@ -388,8 +388,6 @@
     if (!w) return;
     lastW = w;
     build(w);
-    const details = document.querySelector('.skilltext');
-    if (details) details.removeAttribute('open');
   };
 
   if ('ResizeObserver' in window) {
