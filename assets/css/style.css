@@ -470,6 +470,9 @@ body:has(.bento-page) .site-footer { border-top: 2px solid #1b1a17; }
 .ar-11 { aspect-ratio: 1 / 1; }
 .ar-219 { aspect-ratio: 21 / 9; }
 .ar-pipeline { aspect-ratio: 660 / 980; display: block; background: #fafaf7; }
+.ar-vault { aspect-ratio: 660 / 840; display: block; background: #fafaf7; }
+.ar-jobs { aspect-ratio: 660 / 1170; display: block; background: #fafaf7; }
+.ar-clinic { aspect-ratio: 660 / 1090; display: block; background: #fafaf7; }
 a.media-box { cursor: zoom-in; }
 .t-media figcaption { padding: 1rem 1.25rem 1.1rem; }
 .t-media figcaption h3 { margin: 0; font-size: 1.1rem; }

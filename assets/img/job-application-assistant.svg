@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 1170" width="660" height="1170" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .ln { stroke: #444; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .fail { stroke: #C0392B; stroke-width: 2; fill: none; stroke-dasharray: 6 5; marker-end: url(#arr); }
+      .st { fill: #fff; stroke: #1E3A64; stroke-width: 1.8; }
+      .inp { fill: #E0ECFF; stroke: #3B6FC9; stroke-width: 1.6; }
+      .dec { fill: #FFF4D6; stroke: #C99A1A; stroke-width: 2; }
+      .stop { fill: #EEF0F3; stroke: #8A94A3; stroke-width: 1.5; }
+      .t { font-size: 15px; font-weight: 700; fill: #14213D; }
+      .s { font-size: 13px; fill: #334155; }
+      .gt { font-size: 14px; font-weight: 700; fill: #222; }
+      .lbl { font-size: 12px; font-weight: 700; fill: #555; }
+    </style>
+  </defs>
+
+  <rect width="660" height="1170" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Job application assistant</text>
+  <text x="20" y="66" font-size="14" fill="#555">A job post becomes a ready-to-send application. Nothing is sent automatically.</text>
+
+  <!-- Inputs -->
+  <rect class="inp" x="20" y="88" width="195" height="48" rx="10"/>
+  <text x="117" y="108" text-anchor="middle" class="t">Job boards</text>
+  <text x="117" y="126" text-anchor="middle" class="s">chosen categories</text>
+  <rect class="inp" x="232" y="88" width="196" height="48" rx="10"/>
+  <text x="330" y="108" text-anchor="middle" class="t">Remote job sites</text>
+  <text x="330" y="126" text-anchor="middle" class="s">worldwide roles</text>
+  <rect class="inp" x="445" y="88" width="195" height="48" rx="10"/>
+  <text x="542" y="108" text-anchor="middle" class="t">Telegram</text>
+  <text x="542" y="126" text-anchor="middle" class="s">screenshots I forward</text>
+  <path class="ln" d="M117,136 L117,154"/>
+  <path class="ln" d="M330,136 L330,154"/>
+  <path class="ln" d="M542,136 L542,154"/>
+
+  <!-- Trigger -->
+  <rect x="20" y="156" width="620" height="46" rx="10" fill="#EDE4FF" stroke="#7048C8" stroke-width="1.6"/>
+  <text x="330" y="176" text-anchor="middle" class="t">Daily scheduled run, one bot per source</text>
+  <text x="330" y="194" text-anchor="middle" class="s">Python does the fixed steps; Claude reads, scores and writes</text>
+  <path class="ln" d="M380,202 L380,222"/>
+
+  <!-- 1 Fetch -->
+  <rect class="st" x="170" y="224" width="420" height="56" rx="10"/>
+  <text x="380" y="248" text-anchor="middle" class="t">1  Fetch new posts</text>
+  <text x="380" y="268" text-anchor="middle" class="s">drop the ones already seen</text>
+  <path class="ln" d="M380,280 L380,300"/>
+
+  <!-- D1 -->
+  <polygon class="dec" points="380,302 460,330 380,358 300,330"/>
+  <text x="380" y="335" text-anchor="middle" class="gt">New posts?</text>
+  <path class="ln" d="M300,330 L152,330"/>
+  <text x="226" y="322" text-anchor="middle" class="lbl">no</text>
+  <rect class="stop" x="20" y="306" width="130" height="48" rx="10"/>
+  <text x="85" y="326" text-anchor="middle" class="t">Stop</text>
+  <text x="85" y="344" text-anchor="middle" class="s">nothing new</text>
+  <path class="ln" d="M380,358 L380,380"/>
+  <text x="390" y="374" class="lbl">yes</text>
+
+  <!-- 2 Filter -->
+  <rect class="st" x="170" y="382" width="420" height="56" rx="10"/>
+  <text x="380" y="406" text-anchor="middle" class="t">2  Filter</text>
+  <text x="380" y="426" text-anchor="middle" class="s">duplicates in the sheet, region-locked or old roles</text>
+  <path class="ln" d="M380,438 L380,458"/>
+
+  <!-- 3 Read -->
+  <rect class="st" x="170" y="460" width="420" height="56" rx="10"/>
+  <text x="380" y="484" text-anchor="middle" class="t">3  Read the real advert</text>
+  <text x="380" y="504" text-anchor="middle" class="s">advert image, screenshot or full job page</text>
+  <path class="ln" d="M380,516 L380,536"/>
+
+  <!-- 4 Score -->
+  <rect class="st" x="170" y="538" width="420" height="56" rx="10"/>
+  <text x="380" y="562" text-anchor="middle" class="t">4  Score the match</text>
+  <text x="380" y="582" text-anchor="middle" class="s">0 to 100% against the best-fitting base CV</text>
+  <path class="ln" d="M380,594 L380,614"/>
+
+  <!-- D2 -->
+  <polygon class="dec" points="380,616 460,646 380,676 300,646"/>
+  <text x="380" y="651" text-anchor="middle" class="gt">Match?</text>
+  <path class="ln" d="M300,646 L152,646"/>
+  <text x="226" y="638" text-anchor="middle" class="lbl">under 50%</text>
+  <rect class="stop" x="20" y="622" width="130" height="48" rx="10"/>
+  <text x="85" y="642" text-anchor="middle" class="t">Dropped</text>
+  <text x="85" y="660" text-anchor="middle" class="s">not listed</text>
+  <path class="ln" d="M460,646 L620,646 L620,1044 L592,1044"/>
+  <text x="540" y="638" text-anchor="middle" class="lbl">50 to 59%</text>
+  <text transform="translate(630,845) rotate(90)" text-anchor="middle" class="lbl">listed only, no CV</text>
+  <path class="ln" d="M380,676 L380,698"/>
+  <text x="390" y="692" class="lbl">60%+</text>
+
+  <!-- 5 Tailor -->
+  <rect class="st" x="170" y="700" width="420" height="56" rx="10"/>
+  <text x="380" y="724" text-anchor="middle" class="t">5  Tailor the CV</text>
+  <text x="380" y="744" text-anchor="middle" class="s">headline, summary and bullets in the advert's terms</text>
+  <path class="ln" d="M380,756 L380,776"/>
+
+  <!-- 6 Build -->
+  <rect class="st" x="170" y="778" width="420" height="56" rx="10"/>
+  <text x="380" y="802" text-anchor="middle" class="t">6  Build Word and PDF</text>
+  <text x="380" y="822" text-anchor="middle" class="s">from the base CV, facts unchanged</text>
+  <path class="ln" d="M380,834 L380,854"/>
+
+  <!-- D3 -->
+  <polygon class="dec" points="380,856 460,886 380,916 300,886"/>
+  <text x="380" y="891" text-anchor="middle" class="gt">Verified?</text>
+  <path class="fail" d="M300,886 L85,886 L85,728 L168,728"/>
+  <text x="196" y="878" text-anchor="middle" class="lbl" style="fill:#C0392B">fail: fix</text>
+  <text x="20" y="922" font-size="12" fill="#555">Fails on numbers,</text>
+  <text x="20" y="938" font-size="12" fill="#555">dates or titles</text>
+  <text x="20" y="954" font-size="12" fill="#555">not in the base CV</text>
+  <path class="ln" d="M380,916 L380,936"/>
+  <text x="390" y="930" class="lbl">pass</text>
+
+  <!-- 7 Apply -->
+  <rect class="st" x="170" y="938" width="420" height="56" rx="10"/>
+  <text x="380" y="962" text-anchor="middle" class="t">7  Find how to apply</text>
+  <text x="380" y="982" text-anchor="middle" class="s">apply email or link, plus a drafted cover email</text>
+  <path class="ln" d="M380,994 L380,1014"/>
+
+  <!-- 8 Sheet -->
+  <rect x="170" y="1016" width="420" height="56" rx="10" fill="#DDF5E6" stroke="#2F8A55" stroke-width="1.8"/>
+  <text x="380" y="1040" text-anchor="middle" class="t">8  Write rows to Google Sheets</text>
+  <text x="380" y="1060" text-anchor="middle" class="s">a tab for today, sorted by match</text>
+  <path class="ln" d="M380,1072 L380,1092"/>
+
+  <!-- Human -->
+  <rect x="170" y="1094" width="420" height="56" rx="10" fill="#2F8A55" stroke="#1F6B40" stroke-width="1.8"/>
+  <text x="380" y="1118" text-anchor="middle" class="t" style="fill:#fff">I review each row and apply</text>
+  <text x="380" y="1138" text-anchor="middle" class="s" style="fill:#E8FFF0">the bots only prepare drafts</text>
+</svg>

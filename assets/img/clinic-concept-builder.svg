@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 1090" width="660" height="1090" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#455A64"/>
+    </marker>
+    <style>
+      .ln { stroke: #455A64; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .bare { stroke: #455A64; stroke-width: 2; fill: none; }
+      .dash { stroke: #7B3FB3; stroke-width: 1.8; fill: none; stroke-dasharray: 6 4; marker-end: url(#arr); }
+      .p { fill: #E8F0FE; stroke: #3367D6; stroke-width: 1.6; }
+      .d { fill: #FFF4D6; stroke: #C58A00; stroke-width: 1.6; }
+      .o { fill: #E6F4EA; stroke: #2E7D32; stroke-width: 1.8; }
+      .l { fill: #F3E8FD; stroke: #7B3FB3; stroke-width: 1.6; stroke-dasharray: 6 4; }
+      .t { font-size: 15px; font-weight: 700; fill: #1F2933; }
+      .s { font-size: 13px; fill: #37474F; }
+      .lbl { font-size: 12px; font-weight: 700; fill: #455A64; }
+    </style>
+  </defs>
+
+  <rect width="660" height="1090" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Clinic website concept builder</text>
+  <text x="20" y="66" font-size="14" fill="#555">A clinic lead becomes a live concept site, built only from published facts.</text>
+
+  <!-- Lead -->
+  <rect x="270" y="88" width="220" height="44" rx="22" fill="#263238"/>
+  <text x="380" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">New clinic lead</text>
+  <path class="ln" d="M380,132 L380,150"/>
+
+  <!-- 1 -->
+  <rect class="p" x="170" y="152" width="420" height="56" rx="10"/>
+  <text x="380" y="176" text-anchor="middle" class="t">1  Gather the inputs</text>
+  <text x="380" y="196" text-anchor="middle" class="s">name, city, Instagram, Maps listing or website</text>
+  <path class="ln" d="M380,208 L380,226"/>
+
+  <!-- 2 -->
+  <rect class="p" x="170" y="228" width="420" height="56" rx="10"/>
+  <text x="380" y="252" text-anchor="middle" class="t">2  Pick a tier</text>
+  <text x="380" y="272" text-anchor="middle" class="s">from the clinic's current web presence</text>
+
+  <!-- Tier split -->
+  <path class="bare" d="M380,284 L380,294 M115,294 L545,294"/>
+  <path class="ln" d="M115,294 L115,304"/>
+  <path class="ln" d="M330,294 L330,304"/>
+  <path class="ln" d="M545,294 L545,304"/>
+  <rect class="d" x="20" y="306" width="190" height="62" rx="10"/>
+  <text x="115" y="331" text-anchor="middle" class="t">A  Instagram only</text>
+  <text x="115" y="351" text-anchor="middle" class="s">full homepage</text>
+  <rect class="d" x="235" y="306" width="190" height="62" rx="10"/>
+  <text x="330" y="331" text-anchor="middle" class="t">B  Old or broken site</text>
+  <text x="330" y="351" text-anchor="middle" class="s">homepage + before/after</text>
+  <rect class="d" x="450" y="306" width="190" height="62" rx="10"/>
+  <text x="545" y="331" text-anchor="middle" class="t">C  Modern site</text>
+  <text x="545" y="351" text-anchor="middle" class="s">one treatment page</text>
+  <path class="bare" d="M115,368 L115,380 M330,368 L330,380 M545,368 L545,380 M115,380 L545,380"/>
+  <path class="ln" d="M380,380 L380,398"/>
+
+  <!-- 3 -->
+  <rect class="p" x="170" y="400" width="420" height="56" rx="10"/>
+  <text x="380" y="424" text-anchor="middle" class="t">3  Pull brand and listing details</text>
+  <text x="380" y="444" text-anchor="middle" class="s">colours from the logo, facts from the Google listing</text>
+  <path class="ln" d="M380,456 L380,474"/>
+
+  <!-- 4 -->
+  <rect class="p" x="170" y="476" width="420" height="56" rx="10"/>
+  <text x="380" y="500" text-anchor="middle" class="t">4  Confirm the facts</text>
+  <text x="380" y="520" text-anchor="middle" class="s">treatments, doctor, rating and contact, checked first</text>
+  <path class="ln" d="M380,532 L380,550"/>
+
+  <!-- 5 -->
+  <rect class="p" x="170" y="552" width="420" height="72" rx="10"/>
+  <text x="380" y="576" text-anchor="middle" class="t">5  Build from a template</text>
+  <text x="380" y="596" text-anchor="middle" class="s">dental, aesthetic or cosmetic surgery,</text>
+  <text x="380" y="614" text-anchor="middle" class="s">in English and Arabic (right to left)</text>
+
+  <!-- Reference (optional) -->
+  <rect class="l" x="20" y="556" width="130" height="64" rx="10"/>
+  <text x="85" y="577" text-anchor="middle" font-size="14" font-weight="700" fill="#7B3FB3">Reference site</text>
+  <text x="85" y="595" text-anchor="middle" class="s">patterns to borrow,</text>
+  <text x="85" y="611" text-anchor="middle" class="s">never copied</text>
+  <path class="dash" d="M150,588 L168,588"/>
+  <path class="ln" d="M380,624 L380,642"/>
+
+  <!-- 6 -->
+  <rect class="p" x="170" y="644" width="420" height="56" rx="10"/>
+  <text x="380" y="668" text-anchor="middle" class="t">6  Check the layout</text>
+  <text x="380" y="688" text-anchor="middle" class="s">phone and desktop: clipping, overlaps, contrast</text>
+  <path class="ln" d="M380,700 L380,718"/>
+
+  <!-- Decision -->
+  <polygon class="d" points="380,720 460,750 380,780 300,750" stroke-width="2"/>
+  <text x="380" y="755" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Looks right?</text>
+  <path class="ln" d="M460,750 L618,750 L618,588 L592,588"/>
+  <text x="540" y="742" text-anchor="middle" class="lbl">no, fix</text>
+  <path class="ln" d="M380,780 L380,800"/>
+  <text x="390" y="794" class="lbl">yes</text>
+
+  <!-- 7 -->
+  <rect class="o" x="170" y="802" width="420" height="56" rx="10"/>
+  <text x="380" y="826" text-anchor="middle" class="t">7  Publish a preview link</text>
+  <text x="380" y="846" text-anchor="middle" class="s">concept banner on top, hidden from search</text>
+  <path class="ln" d="M380,858 L380,876"/>
+
+  <!-- End -->
+  <rect x="230" y="878" width="300" height="56" rx="28" fill="#263238"/>
+  <text x="380" y="902" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Send the preview link</text>
+  <text x="380" y="921" text-anchor="middle" font-size="13" fill="#CFD8DC">with screenshots and a short email</text>
+
+  <!-- Rules -->
+  <rect x="20" y="956" width="620" height="116" rx="10" fill="#FFFDE7" stroke="#9E9D24" stroke-width="1.5"/>
+  <text x="36" y="980" font-size="14" font-weight="700" fill="#5F5E14">Rules on every demo</text>
+  <text x="36" y="1002" class="s">•  A banner says it is a proposal, not the clinic's live site</text>
+  <text x="36" y="1020" class="s">•  Kept out of search engines</text>
+  <text x="36" y="1038" class="s">•  Only facts the clinic publishes: no invented reviews, prices or results</text>
+  <text x="36" y="1056" class="s">•  Taken down straight away if the clinic asks</text>
+</svg>

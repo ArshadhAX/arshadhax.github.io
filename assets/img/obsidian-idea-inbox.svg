@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 840" width="660" height="840" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .ln { stroke: #444; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .pill { font-size: 15px; font-weight: 700; fill: #fff; }
+      .lh { font-size: 16px; font-weight: 700; }
+      .ls { font-size: 12px; fill: #555; }
+      .t { font-size: 14px; font-weight: 600; fill: #222; }
+      .s { font-size: 12.5px; fill: #444; }
+      .lbl { font-size: 12px; font-weight: 600; fill: #555; }
+    </style>
+  </defs>
+
+  <rect width="660" height="840" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Obsidian idea inbox</text>
+  <text x="20" y="66" font-size="14" fill="#555">Claude reads and writes Obsidian vaults through local MCP servers.</text>
+
+  <!-- Triggers -->
+  <rect x="30" y="88" width="285" height="44" rx="22" fill="#111827"/>
+  <text x="172" y="115" text-anchor="middle" class="pill">You, in a Claude session</text>
+  <rect x="345" y="88" width="285" height="44" rx="22" fill="#111827"/>
+  <text x="487" y="115" text-anchor="middle" class="pill">Daily schedule</text>
+  <path class="ln" d="M172,132 L172,156"/>
+  <path class="ln" d="M487,132 L487,156"/>
+
+  <!-- Inbox -->
+  <rect x="30" y="158" width="600" height="42" rx="8" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="330" y="184" text-anchor="middle" class="t">Inbox: videos, images, audio and text</text>
+  <path class="ln" d="M172,200 L172,218"/>
+  <path class="ln" d="M487,200 L487,218"/>
+
+  <!-- Lane: interactive -->
+  <rect x="30" y="220" width="285" height="310" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="172" y="246" text-anchor="middle" class="lh" style="fill:#1D4ED8">Interactive</text>
+  <text x="172" y="264" text-anchor="middle" class="ls">step by step, in a session</text>
+
+  <rect x="45" y="276" width="255" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="172" y="297" text-anchor="middle" class="t">Transcribe and grab frames</text>
+  <text x="172" y="315" text-anchor="middle" class="s">whisper.cpp and ffmpeg</text>
+  <path class="ln" d="M172,326 L172,338"/>
+  <rect x="45" y="340" width="255" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="172" y="361" text-anchor="middle" class="t">Claude analyses each item</text>
+  <text x="172" y="379" text-anchor="middle" class="s">against the existing categories</text>
+  <path class="ln" d="M172,390 L172,402"/>
+  <rect x="45" y="404" width="255" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="172" y="425" text-anchor="middle" class="t">Write the idea note</text>
+  <text x="172" y="443" text-anchor="middle" class="s">and file the original by month</text>
+  <path class="ln" d="M172,454 L172,466"/>
+  <rect x="45" y="468" width="255" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="172" y="489" text-anchor="middle" class="t">Update the indexes</text>
+  <text x="172" y="507" text-anchor="middle" class="s">categories, recent notes, summary</text>
+
+  <!-- Thinking skills -->
+  <rect x="120" y="548" width="195" height="67" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="217" y="571" text-anchor="middle" class="t" style="fill:#6D28D9">Thinking skills</text>
+  <text x="217" y="590" text-anchor="middle" class="s">brainstorm, flesh out ideas,</text>
+  <text x="217" y="606" text-anchor="middle" class="s">generate new ones</text>
+
+  <!-- Lane: headless -->
+  <rect x="345" y="220" width="285" height="395" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="487" y="246" text-anchor="middle" class="lh" style="fill:#C2410C">Headless, daily</text>
+  <text x="487" y="264" text-anchor="middle" class="ls">no one at the keyboard</text>
+
+  <rect x="360" y="276" width="255" height="50" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="487" y="297" text-anchor="middle" class="t">Dedupe and snapshot</text>
+  <text x="487" y="315" text-anchor="middle" class="s">skip files already processed</text>
+  <path class="ln" d="M487,326 L487,338"/>
+  <rect x="360" y="340" width="255" height="50" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="487" y="361" text-anchor="middle" class="t">Transcribe or OCR</text>
+  <text x="487" y="379" text-anchor="middle" class="s">faster-whisper, three files at once</text>
+  <path class="ln" d="M487,390 L487,402"/>
+  <rect x="360" y="404" width="255" height="50" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="487" y="425" text-anchor="middle" class="t">Locked-down Claude run</text>
+  <text x="487" y="443" text-anchor="middle" class="s">allowed tools only, path guard</text>
+  <path class="ln" d="M487,454 L487,466"/>
+
+  <polygon points="487,468 542,498 487,528 432,498" fill="#fff" stroke="#EA580C" stroke-width="2"/>
+  <text x="487" y="503" text-anchor="middle" class="t" font-size="13">Tests pass?</text>
+  <path class="ln" d="M542,498 L556,498"/>
+  <text x="549" y="489" text-anchor="middle" class="lbl">no</text>
+  <rect x="558" y="476" width="64" height="44" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="590" y="495" text-anchor="middle" class="s" font-weight="600">Roll</text>
+  <text x="590" y="511" text-anchor="middle" class="s" font-weight="600">back</text>
+  <path class="ln" d="M487,528 L487,548"/>
+  <text x="497" y="542" class="lbl">yes</text>
+  <rect x="360" y="550" width="255" height="50" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="487" y="571" text-anchor="middle" class="t">Keep the batch</text>
+  <text x="487" y="589" text-anchor="middle" class="s">notes, summary, files marked done</text>
+
+  <!-- To MCP -->
+  <path class="ln" d="M70,530 L70,643"/>
+  <path class="ln" d="M217,615 L217,643"/>
+  <path class="ln" d="M487,615 L487,643"/>
+  <text x="80" y="632" class="lbl">read and write notes</text>
+
+  <!-- MCP layer -->
+  <rect x="30" y="645" width="600" height="82" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <text x="330" y="670" text-anchor="middle" class="lh" style="fill:#047857">Local MCP server, one per vault</text>
+  <text x="330" y="692" text-anchor="middle" class="s">9 note tools: list, read, search, create, append, edit, move, delete, backlinks</text>
+  <text x="330" y="711" text-anchor="middle" class="s">Paths stay inside the vault, and vaults never mix</text>
+  <path class="ln" d="M172,727 L172,753"/>
+  <path class="ln" d="M487,727 L487,753"/>
+
+  <!-- Vaults -->
+  <rect x="30" y="755" width="285" height="60" rx="10" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+  <text x="172" y="780" text-anchor="middle" class="t">Ideas vault</text>
+  <text x="172" y="799" text-anchor="middle" class="s">brand and marketing ideas</text>
+  <rect x="345" y="755" width="285" height="60" rx="10" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+  <text x="487" y="780" text-anchor="middle" class="t">Knowledge vault</text>
+  <text x="487" y="799" text-anchor="middle" class="s">marketing knowledge library</text>
+</svg>

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Builds: Bespoke Systems | Arshadh Haroon</title>
-  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, an offline-first inventory PWA and a zero-hardware fleet tracker.">
+  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, an Obsidian idea inbox, a job application assistant, a clinic website concept builder, an offline-first inventory PWA and a zero-hardware fleet tracker.">
   <link rel="canonical" href="https://arshadhharoon.is-a.dev/builds/">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Builds: Bespoke Systems | Arshadh Haroon">
   <meta property="og:description" content="What each bespoke system does, its stack and its outcome, built and in progress.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/builds/">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261223">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261226">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -20,7 +20,7 @@
     "url": "https://arshadhharoon.is-a.dev/",
     "email": "mailto:Arshadh.haroon@gmail.com",
     "jobTitle": "Marketer and software builder",
-    "knowsAbout": ["Remotion", "Cloudflare Workers", "Cloudflare D1", "IndexedDB", "MapLibre GL JS", "Workflow automation"]
+    "knowsAbout": ["Remotion", "Model Context Protocol", "Obsidian", "Python", "Playwright", "Cloudflare Workers", "Cloudflare D1", "IndexedDB", "MapLibre GL JS", "Workflow automation"]
   }
   </script>
 </head>
@@ -64,6 +64,57 @@
             <img src="/assets/img/remotion-pipeline.svg" alt="Flowchart of the video pipeline: a brief leads to plan, assets, build, review and render. Approval gates follow plan, build and render; feedback loops back to fix only the scenes named, and the last approved render is delivered." width="660" height="980" loading="lazy">
           </a>
           <figcaption><h3>How it works</h3><p>Six stages, three approval gates.</p></figcaption>
+        </figure>
+      </section>
+      <section class="bento builds" id="obsidian-idea-inbox">
+        <div class="tile span-2 t-info reveal">
+          <span class="tag status">Built</span><span class="tag">Claude</span><span class="tag">MCP</span><span class="tag">Obsidian</span><span class="tag">Node</span>
+          <h2>Obsidian Idea Inbox</h2>
+          <dl>
+            <div><dt>What it does</dt><dd>Turns videos, images, audio and text dropped into an inbox into categorised idea notes in Obsidian, either step by step in a Claude session or headless once a day. Thinking skills then brainstorm and flesh out ideas from the notes.</dd></div>
+            <div><dt>Stack</dt><dd>A local MCP server in Node with nine note tools, one server per vault. whisper.cpp, faster-whisper and ffmpeg for transcripts and frames, and Windows Task Scheduler for the daily run.</dd></div>
+            <div><dt>Outcome</dt><dd>The inbox empties itself into searchable notes. The daily run skips files it has already done, is limited to approved tools and paths, and rolls back any batch that fails its tests.</dd></div>
+          </dl>
+        </div>
+        <figure class="tile t-media span-2 reveal">
+          <a class="media-box ar-vault" href="/assets/img/obsidian-idea-inbox.svg" target="_blank" rel="noopener">
+            <img src="/assets/img/obsidian-idea-inbox.svg" alt="Flowchart of the Obsidian idea inbox: a Claude session or a daily schedule processes an inbox of videos, images, audio and text. The interactive path transcribes, analyses, writes idea notes and updates indexes; the headless path dedupes, transcribes, runs Claude with locked-down tools and rolls back if tests fail. Both, plus thinking skills, read and write notes through a local MCP server per Obsidian vault." width="660" height="840" loading="lazy">
+          </a>
+          <figcaption><h3>How it works</h3><p>Two ways in, one MCP server per vault.</p></figcaption>
+        </figure>
+      </section>
+      <section class="bento builds" id="job-application-assistant">
+        <div class="tile span-2 t-info reveal">
+          <span class="tag status">Built</span><span class="tag">Claude</span><span class="tag">Python</span><span class="tag">Google Sheets</span>
+          <h2>Job Application Assistant</h2>
+          <dl>
+            <div><dt>What it does</dt><dd>Daily bots read new posts from job boards, remote job sites and forwarded Telegram screenshots. They score each role against my base CVs, and for strong matches build a tailored CV, find how to apply and draft a cover email.</dd></div>
+            <div><dt>Stack</dt><dd>Claude scheduled tasks, one per source. Python scripts handle fetching, deduping and building Word and PDF CVs; Claude reads the adverts, scores and writes. Results land in Google Sheets.</dd></div>
+            <div><dt>Outcome</dt><dd>Each morning brings a sheet of ranked roles with a ready CV and email for every strong match. A checker fails any CV that adds a number, date or title not in the base CV, and nothing is ever sent automatically.</dd></div>
+          </dl>
+        </div>
+        <figure class="tile t-media span-2 reveal">
+          <a class="media-box ar-jobs" href="/assets/img/job-application-assistant.svg" target="_blank" rel="noopener">
+            <img src="/assets/img/job-application-assistant.svg" alt="Flowchart of the job application assistant: job boards, remote job sites and Telegram screenshots feed a daily run. New posts are filtered, read and scored; under 50% is dropped, 50 to 59% is listed only, and 60% and up gets a tailored CV that must pass verification, an apply route and a cover email. Rows go to Google Sheets, and I review and apply by hand." width="660" height="1170" loading="lazy">
+          </a>
+          <figcaption><h3>How it works</h3><p>Eight steps, and a human sends every application.</p></figcaption>
+        </figure>
+      </section>
+      <section class="bento builds" id="clinic-concept-builder">
+        <div class="tile span-2 t-info reveal">
+          <span class="tag status">Built</span><span class="tag">Python</span><span class="tag">Jinja2</span><span class="tag">Playwright</span><span class="tag">GitHub Pages</span>
+          <h2>Clinic Website Concept Builder</h2>
+          <dl>
+            <div><dt>What it does</dt><dd>Turns a dental, aesthetic or cosmetic surgery clinic lead into a live concept website. The clinic's current web presence sets the scope: a full homepage, a homepage with a before and after, or a single treatment page.</dd></div>
+            <div><dt>Stack</dt><dd>Python tools pull brand colours and Google listing details, Jinja2 templates build the site in English and Arabic, Playwright checks the layout on phone and desktop, and GitHub Pages hosts the preview.</dd></div>
+            <div><dt>Outcome</dt><dd>A tailored preview link with screenshots, ready to send. Every demo carries a concept banner, stays out of search engines, uses only facts the clinic publishes, and comes down straight away on request.</dd></div>
+          </dl>
+        </div>
+        <figure class="tile t-media span-2 reveal">
+          <a class="media-box ar-clinic" href="/assets/img/clinic-concept-builder.svg" target="_blank" rel="noopener">
+            <img src="/assets/img/clinic-concept-builder.svg" alt="Flowchart of the clinic website concept builder: a clinic lead's inputs set one of three tiers (Instagram only, old site, modern site). Brand and listing details are pulled, facts are confirmed, and a site is built from a template in English and Arabic, optionally informed by a reference site. A layout check loops back until it looks right, then a preview link is published and sent. Rules: concept banner, kept out of search, only published facts, taken down on request." width="660" height="1090" loading="lazy">
+          </a>
+          <figcaption><h3>How it works</h3><p>Three tiers, one template build, honest by design.</p></figcaption>
         </figure>
       </section>
       <section class="bento builds" id="inventory-pwa">
