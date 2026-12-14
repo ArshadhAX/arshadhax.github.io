@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 836" width="660" height="836" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .ln { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .bare { stroke: #475569; stroke-width: 2; fill: none; }
+      .sec { font-size: 13px; font-weight: 700; letter-spacing: 1px; fill: #64748B; }
+      .t { font-size: 14px; font-weight: 700; fill: #0F172A; }
+      .s { font-size: 12.5px; fill: #334155; }
+      .step { fill: #EEF2FF; stroke: #4F46E5; stroke-width: 1.6; }
+      .dec { fill: #FEF9C3; stroke: #CA8A04; stroke-width: 2; }
+      .ask { fill: #FFEDD5; stroke: #EA580C; stroke-width: 1.6; }
+      .no { fill: #FEE2E2; stroke: #DC2626; stroke-width: 1.6; }
+      .yes { fill: #DCFCE7; stroke: #16A34A; stroke-width: 1.6; }
+      .grey { fill: #F8FAFC; stroke: #64748B; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <rect width="660" height="836" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">AI tool sandbox</text>
+  <text x="20" y="66" font-size="14" fill="#555">A quarantine folder for new skills and repos. Nothing inside can change the rest.</text>
+
+  <!-- Part 1 -->
+  <text x="20" y="100" class="sec">EVERY ACTION CLAUDE TAKES</text>
+  <rect class="step" x="210" y="112" width="240" height="40" rx="20"/>
+  <text x="330" y="137" text-anchor="middle" class="t">A request to Claude</text>
+  <path class="ln" d="M330,152 L330,170"/>
+  <rect class="step" x="170" y="172" width="320" height="44" rx="8"/>
+  <text x="330" y="191" text-anchor="middle" class="t">Claude Code session in the folder</text>
+  <text x="330" y="208" text-anchor="middle" class="s">sandbox on, bypass mode off</text>
+  <path class="ln" d="M330,216 L330,234"/>
+  <polygon class="dec" points="330,236 420,266 330,296 240,266"/>
+  <text x="330" y="271" text-anchor="middle" class="t" font-size="13">What kind of action?</text>
+  <path class="bare" d="M330,296 L330,314 M92,314 L566,314"/>
+  <path class="ln" d="M92,314 L92,332"/>
+  <path class="ln" d="M250,314 L250,332"/>
+  <path class="ln" d="M408,314 L408,332"/>
+  <path class="ln" d="M566,314 L566,332"/>
+
+  <rect class="step" x="20" y="334" width="145" height="56" rx="8"/>
+  <text x="92" y="358" text-anchor="middle" class="t">Write or edit</text>
+  <text x="92" y="376" text-anchor="middle" class="t">a file</text>
+  <rect class="step" x="178" y="334" width="145" height="56" rx="8"/>
+  <text x="250" y="358" text-anchor="middle" class="t">Clone a repo</text>
+  <text x="250" y="376" text-anchor="middle" class="s">from GitHub</text>
+  <rect class="step" x="336" y="334" width="145" height="56" rx="8"/>
+  <text x="408" y="358" text-anchor="middle" class="t">Install or run</text>
+  <text x="408" y="376" text-anchor="middle" class="t">code</text>
+  <rect class="step" x="494" y="334" width="145" height="56" rx="8"/>
+  <text x="566" y="358" text-anchor="middle" class="t">Push, install</text>
+  <text x="566" y="376" text-anchor="middle" class="t">globally, settings</text>
+  <path class="ln" d="M92,390 L92,408"/>
+  <path class="ln" d="M250,390 L250,408"/>
+  <path class="ln" d="M408,390 L408,408"/>
+  <path class="ln" d="M566,390 L566,408"/>
+
+  <rect class="yes" x="20" y="410" width="145" height="70" rx="8"/>
+  <text x="92" y="434" text-anchor="middle" class="t">Allowed inside</text>
+  <text x="92" y="452" text-anchor="middle" class="s">blocked anywhere</text>
+  <text x="92" y="468" text-anchor="middle" class="s">else by a hook</text>
+  <rect class="yes" x="178" y="410" width="145" height="70" rx="8"/>
+  <text x="250" y="434" text-anchor="middle" class="t">Allowed inside</text>
+  <text x="250" y="452" text-anchor="middle" class="s">one plain command,</text>
+  <text x="250" y="468" text-anchor="middle" class="s">else blocked</text>
+  <rect class="ask" x="336" y="410" width="145" height="70" rx="8"/>
+  <text x="408" y="434" text-anchor="middle" class="t">Asks me first</text>
+  <text x="408" y="452" text-anchor="middle" class="s">then runs in</text>
+  <text x="408" y="468" text-anchor="middle" class="s">the sandbox</text>
+  <rect class="no" x="494" y="410" width="145" height="70" rx="8"/>
+  <text x="566" y="434" text-anchor="middle" class="t">Always blocked</text>
+  <text x="566" y="452" text-anchor="middle" class="s">even if asked; only</text>
+  <text x="566" y="468" text-anchor="middle" class="s">I can edit the guards</text>
+
+  <rect class="grey" x="20" y="498" width="619" height="40" rx="8"/>
+  <text x="330" y="523" text-anchor="middle" class="s">Caches stay local, install scripts are off, Python only in a venv, secrets cannot be read</text>
+
+  <!-- Part 2 -->
+  <text x="20" y="574" class="sec">TRYING A NEW REPO OR SKILL</text>
+  <rect class="step" x="20" y="584" width="145" height="56" rx="8"/>
+  <text x="92" y="607" text-anchor="middle" class="t">Clone it</text>
+  <text x="92" y="626" text-anchor="middle" class="s">into the folder</text>
+  <rect class="step" x="178" y="584" width="145" height="56" rx="8"/>
+  <text x="250" y="607" text-anchor="middle" class="t">Read as untrusted</text>
+  <text x="250" y="626" text-anchor="middle" class="s">readme, scripts, config</text>
+  <rect class="ask" x="336" y="584" width="145" height="56" rx="8"/>
+  <text x="408" y="607" text-anchor="middle" class="t">Explain, then ask</text>
+  <text x="408" y="626" text-anchor="middle" class="s">nothing runs unasked</text>
+  <rect class="step" x="494" y="584" width="145" height="56" rx="8"/>
+  <text x="566" y="607" text-anchor="middle" class="t">Install locally</text>
+  <text x="566" y="626" text-anchor="middle" class="s">venv or local npm</text>
+  <path class="ln" d="M165,612 L176,612"/>
+  <path class="ln" d="M323,612 L334,612"/>
+  <path class="ln" d="M481,612 L492,612"/>
+
+  <path class="ln" d="M566,640 L566,690 L412,690"/>
+  <polygon class="dec" points="330,660 410,690 330,720 250,690"/>
+  <text x="330" y="695" text-anchor="middle" class="t" font-size="13">Worth keeping?</text>
+  <path class="bare" d="M330,720 L330,740 M92,740 L566,740"/>
+  <path class="ln" d="M92,740 L92,758"/>
+  <path class="ln" d="M250,740 L250,758"/>
+  <path class="ln" d="M408,740 L408,758"/>
+  <path class="ln" d="M566,740 L566,758"/>
+
+  <rect class="grey" x="20" y="760" width="145" height="56" rx="8"/>
+  <text x="92" y="783" text-anchor="middle" class="t">Not useful</text>
+  <text x="92" y="802" text-anchor="middle" class="s">left unused</text>
+  <rect class="step" x="178" y="760" width="145" height="56" rx="8"/>
+  <text x="250" y="783" text-anchor="middle" class="t">Still testing</text>
+  <text x="250" y="802" text-anchor="middle" class="s">kept aside</text>
+  <rect class="ask" x="336" y="760" width="145" height="56" rx="8"/>
+  <text x="408" y="783" text-anchor="middle" class="t">Use as a skill</text>
+  <text x="408" y="802" text-anchor="middle" class="s">asks me first</text>
+  <rect class="ask" x="494" y="760" width="145" height="56" rx="8"/>
+  <text x="566" y="783" text-anchor="middle" class="t">Use as a connector</text>
+  <text x="566" y="802" text-anchor="middle" class="s">asks me, never auto-on</text>
+</svg>

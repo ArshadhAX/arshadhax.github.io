@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 980" width="660" height="980" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .ln { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .bare { stroke: #475569; stroke-width: 2; fill: none; }
+      .loop { stroke: #BE123C; stroke-width: 2; fill: none; stroke-dasharray: 6 4; marker-end: url(#arr); }
+      .t { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .s { font-size: 12.5px; fill: #334155; }
+      .gt { font-size: 14px; font-weight: 700; fill: #0F172A; }
+      .lbl { font-size: 12px; font-weight: 700; fill: #475569; }
+      .step { fill: #DBEAFE; stroke: #2563EB; stroke-width: 1.8; }
+      .run { fill: #EDE9FE; stroke: #7C3AED; stroke-width: 1.8; }
+      .dec { fill: #FEF3C7; stroke: #D97706; stroke-width: 2; }
+      .fix { fill: #FFE4E6; stroke: #BE123C; stroke-width: 1.8; }
+      .out { fill: #F3E8FF; stroke: #9333EA; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <rect width="660" height="980" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Code-based 3D modelling</text>
+  <text x="20" y="66" font-size="14" fill="#555">Claude writes each object as code in Sculta, one change at a time.</text>
+
+  <!-- Start -->
+  <rect x="210" y="88" width="240" height="40" rx="20" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="330" y="113" text-anchor="middle" class="t" style="fill:#14532D">An idea for an object</text>
+  <path class="ln" d="M330,128 L330,146"/>
+
+  <rect class="step" x="190" y="148" width="280" height="56" rx="10"/>
+  <text x="330" y="172" text-anchor="middle" class="t">1  Write a brief</text>
+  <text x="330" y="192" text-anchor="middle" class="s">size, purpose, style, what it is not</text>
+  <path class="ln" d="M330,204 L330,222"/>
+
+  <rect class="step" x="190" y="224" width="280" height="56" rx="10"/>
+  <text x="330" y="248" text-anchor="middle" class="t">2  Block out the shape</text>
+  <text x="330" y="268" text-anchor="middle" class="s">as code, real sizes in millimetres</text>
+  <path class="ln" d="M330,280 L330,298"/>
+
+  <rect class="run" x="190" y="300" width="280" height="56" rx="10"/>
+  <text x="330" y="324" text-anchor="middle" class="t">3  Build and check</text>
+  <text x="330" y="344" text-anchor="middle" class="s">strict build, four-view preview</text>
+  <path class="ln" d="M330,356 L330,374"/>
+
+  <!-- D1 -->
+  <polygon class="dec" points="330,376 420,406 330,436 240,406"/>
+  <text x="330" y="411" text-anchor="middle" class="gt">Looks right?</text>
+  <path class="ln" d="M240,406 L162,406"/>
+  <text x="201" y="398" text-anchor="middle" class="lbl">no</text>
+  <rect class="fix" x="20" y="381" width="140" height="50" rx="10"/>
+  <text x="90" y="402" text-anchor="middle" class="s" font-weight="700">Fix it, or add</text>
+  <text x="90" y="420" text-anchor="middle" class="s" font-weight="700">one change</text>
+  <path class="loop" d="M90,381 L90,328 L188,328"/>
+  <path class="ln" d="M330,436 L330,456"/>
+  <text x="340" y="450" class="lbl">yes</text>
+
+  <rect class="step" x="190" y="458" width="280" height="56" rx="10"/>
+  <text x="330" y="482" text-anchor="middle" class="t">4  Show me</text>
+  <text x="330" y="502" text-anchor="middle" class="s">preview and size in plain words</text>
+  <path class="ln" d="M330,514 L330,532"/>
+
+  <!-- D2 -->
+  <polygon class="dec" points="330,534 420,564 330,594 240,564"/>
+  <text x="330" y="569" text-anchor="middle" class="gt">Approved?</text>
+  <path class="ln" d="M420,564 L498,564"/>
+  <text x="459" y="556" text-anchor="middle" class="lbl">no</text>
+  <rect class="fix" x="500" y="539" width="140" height="50" rx="10"/>
+  <text x="570" y="560" text-anchor="middle" class="s" font-weight="700">Fix only what</text>
+  <text x="570" y="578" text-anchor="middle" class="s" font-weight="700">I name</text>
+  <path class="loop" d="M570,539 L570,328 L472,328"/>
+  <path class="ln" d="M330,594 L330,614"/>
+  <text x="340" y="608" class="lbl">yes</text>
+
+  <rect class="run" x="190" y="616" width="280" height="56" rx="10"/>
+  <text x="330" y="640" text-anchor="middle" class="t">5  Export</text>
+  <text x="330" y="660" text-anchor="middle" class="s">one build per format</text>
+
+  <path class="bare" d="M330,672 L330,690 M115,690 L545,690"/>
+  <path class="ln" d="M115,690 L115,706"/>
+  <path class="ln" d="M330,690 L330,706"/>
+  <path class="ln" d="M545,690 L545,706"/>
+  <rect class="out" x="20" y="708" width="190" height="60" rx="10"/>
+  <text x="115" y="732" text-anchor="middle" class="t">3D printing</text>
+  <text x="115" y="752" text-anchor="middle" class="s">STL, STEP and a blueprint</text>
+  <rect class="out" x="235" y="708" width="190" height="60" rx="10"/>
+  <text x="330" y="732" text-anchor="middle" class="t">Video</text>
+  <text x="330" y="752" text-anchor="middle" class="s">GLB, sized in metres</text>
+  <rect class="out" x="450" y="708" width="190" height="60" rx="10"/>
+  <text x="545" y="732" text-anchor="middle" class="t">Games</text>
+  <text x="545" y="752" text-anchor="middle" class="s">GLB with low-poly rules</text>
+  <path class="bare" d="M115,768 L115,784 M330,768 L330,784 M545,768 L545,784 M115,784 L545,784"/>
+  <path class="ln" d="M330,784 L330,804"/>
+
+  <rect x="150" y="806" width="360" height="52" rx="26" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="330" y="828" text-anchor="middle" class="t" style="fill:#14532D">Into a video or a Godot game</text>
+  <text x="330" y="846" text-anchor="middle" class="s">copied over only when I say yes</text>
+
+  <!-- Rules -->
+  <rect x="20" y="878" width="620" height="84" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="36" y="902" font-size="14" font-weight="700" fill="#0F172A">Rules at every step</text>
+  <text x="36" y="924" class="s">•  Block out, then bevel, then cut</text>
+  <text x="340" y="924" class="s">•  One change, one build, one look</text>
+  <text x="36" y="946" class="s">•  Trust the numbers: watertight, size, volume</text>
+  <text x="340" y="946" class="s">•  Real sizes, always in millimetres</text>
+</svg>

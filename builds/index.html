@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Builds: Bespoke Systems | Arshadh Haroon</title>
-  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, an Obsidian idea inbox, a job application assistant, a website concept builder, an offline-first inventory PWA and a zero-hardware fleet tracker.">
+  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, an Obsidian idea inbox, a job application assistant, a website concept builder, an AI tool sandbox, an offline-first inventory PWA and a zero-hardware fleet tracker.">
   <link rel="canonical" href="https://arshadhharoon.is-a.dev/builds/">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Builds: Bespoke Systems | Arshadh Haroon">
   <meta property="og:description" content="What each bespoke system does, its stack and its outcome, built and in progress.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/builds/">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261227">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261229">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -20,7 +20,7 @@
     "url": "https://arshadhharoon.is-a.dev/",
     "email": "mailto:Arshadh.haroon@gmail.com",
     "jobTitle": "Marketer and software builder",
-    "knowsAbout": ["Remotion", "Model Context Protocol", "Obsidian", "Python", "Playwright", "Cloudflare Workers", "Cloudflare D1", "IndexedDB", "MapLibre GL JS", "Workflow automation"]
+    "knowsAbout": ["Remotion", "Model Context Protocol", "Obsidian", "Python", "Playwright", "Claude Code", "Cloudflare Workers", "Cloudflare D1", "IndexedDB", "MapLibre GL JS", "Workflow automation"]
   }
   </script>
 </head>
@@ -115,6 +115,23 @@
             <img src="/assets/img/website-concept-builder.svg" alt="Flowchart of the website concept builder: a clinic lead's inputs set one of three tiers (Instagram only, old site, modern site). Brand and listing details are pulled, facts are confirmed, and a site is built from a template in English and Arabic, optionally informed by a reference site. A layout check loops back until it looks right, then a preview link is published and sent. Rules: concept banner, kept out of search, only published facts, taken down on request." width="660" height="1090" loading="lazy">
           </a>
           <figcaption><h3>How it works</h3><p>Three tiers, one template build, honest by design.</p></figcaption>
+        </figure>
+      </section>
+      <section class="bento builds" id="ai-tool-sandbox">
+        <div class="tile span-2 t-info reveal">
+          <span class="tag status">Built</span><span class="tag">Claude Code</span><span class="tag">PowerShell</span><span class="tag">Sandboxing</span>
+          <h2>AI Tool Sandbox</h2>
+          <dl>
+            <div><dt>What it does</dt><dd>A quarantine folder for trying new Claude skills, MCP connectors and GitHub repos. Claude can work freely inside it, but nothing in it can change anything outside.</dd></div>
+            <div><dt>Stack</dt><dd>Claude Code with its sandbox on and bypass mode disabled, PowerShell hooks that block writes and clones outside the folder, allow, ask and deny rules, and local-only package caches and virtual environments.</dd></div>
+            <div><dt>Outcome</dt><dd>New tools are read as untrusted, explained before anything runs, and installed only locally. Pushes, global installs and system changes are always blocked, and only I can edit the guards.</dd></div>
+          </dl>
+        </div>
+        <figure class="tile t-media span-2 reveal">
+          <a class="media-box ar-sandbox" href="/assets/img/ai-tool-sandbox.svg" target="_blank" rel="noopener">
+            <img src="/assets/img/ai-tool-sandbox.svg" alt="Flowchart of the AI tool sandbox. Every action Claude takes is sorted: file writes and repo clones are allowed inside the folder and blocked outside, installing or running code asks first, and pushes, global installs and settings changes are always blocked. A new repo or skill is cloned, read as untrusted, explained, installed locally, then dropped, kept for testing, or adopted as a skill or connector with approval." width="660" height="836" loading="lazy">
+          </a>
+          <figcaption><h3>How it works</h3><p>Four kinds of action, each with its own guard.</p></figcaption>
         </figure>
       </section>
       <section class="bento builds" id="inventory-pwa">
