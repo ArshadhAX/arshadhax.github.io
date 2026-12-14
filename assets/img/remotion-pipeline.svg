@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 980" width="640" height="980" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .ln { stroke: #444; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .st { fill: #fff; stroke-width: 2; }
+      .sh { font-size: 17px; font-weight: 700; }
+      .sb { font-size: 14px; fill: #333; }
+      .gt { font-size: 14px; font-weight: 700; fill: #222; }
+      .lbl { font-size: 12px; font-weight: 600; fill: #555; }
+      .side { fill: #FFF4D6; stroke: #C99A1A; }
+      .sd { font-size: 13px; fill: #333; }
+      .pill { font-size: 16px; font-weight: 700; fill: #fff; }
+    </style>
+  </defs>
+
+  <rect width="640" height="980" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Programmatic video pipeline</text>
+  <text x="20" y="66" font-size="14" fill="#555">Built in code with Remotion and React. Three approval gates.</text>
+
+  <!-- Brief -->
+  <rect x="270" y="90" width="220" height="44" rx="22" fill="#5B5BD6"/>
+  <text x="380" y="118" text-anchor="middle" class="pill">Brief</text>
+  <path class="ln" d="M380,134 L380,156"/>
+
+  <!-- S1 Plan -->
+  <rect class="st" x="170" y="158" width="420" height="70" rx="10" stroke="#3B6FD8"/>
+  <rect x="170" y="158" width="8" height="70" rx="4" fill="#3B6FD8"/>
+  <text x="192" y="186" class="sh" fill="#3B6FD8">1  Plan</text>
+  <text x="192" y="210" class="sb">Interview, scene plan, wireframes</text>
+  <path class="ln" d="M380,228 L380,248"/>
+
+  <!-- Gate 1 -->
+  <polygon points="380,250 470,283 380,316 290,283" fill="#FFF4D6" stroke="#C99A1A" stroke-width="2"/>
+  <text x="380" y="288" text-anchor="middle" class="gt">Approved?</text>
+  <path class="ln" d="M290,283 L152,283"/>
+  <text x="221" y="275" text-anchor="middle" class="lbl">changes</text>
+  <rect class="side" x="20" y="258" width="130" height="50" rx="8"/>
+  <text x="85" y="279" text-anchor="middle" class="sd">Redraw the</text>
+  <text x="85" y="297" text-anchor="middle" class="sd">scenes named</text>
+  <path class="ln" d="M85,258 L85,193 L168,193"/>
+  <path class="ln" d="M380,316 L380,346"/>
+  <text x="390" y="336" class="lbl">yes</text>
+
+  <!-- S2 Assets -->
+  <rect class="st" x="170" y="348" width="420" height="70" rx="10" stroke="#0E8F8F"/>
+  <rect x="170" y="348" width="8" height="70" rx="4" fill="#0E8F8F"/>
+  <text x="192" y="376" class="sh" fill="#0E8F8F">2  Assets</text>
+  <text x="192" y="400" class="sb">Voice-over, word timings, SFX and music</text>
+  <path class="ln" d="M380,418 L380,438"/>
+
+  <!-- S3 Build -->
+  <rect class="st" x="170" y="440" width="420" height="70" rx="10" stroke="#8E44AD"/>
+  <rect x="170" y="440" width="8" height="70" rx="4" fill="#8E44AD"/>
+  <text x="192" y="468" class="sh" fill="#8E44AD">3  Build</text>
+  <text x="192" y="492" class="sb">Scenes in code, checked as stills</text>
+  <path class="ln" d="M380,510 L380,530"/>
+
+  <!-- Gate 2 -->
+  <polygon points="380,532 470,565 380,598 290,565" fill="#FFF4D6" stroke="#C99A1A" stroke-width="2"/>
+  <text x="380" y="570" text-anchor="middle" class="gt">Approved?</text>
+  <path class="ln" d="M290,565 L152,565"/>
+  <text x="221" y="557" text-anchor="middle" class="lbl">feedback</text>
+  <rect class="side" x="20" y="540" width="130" height="50" rx="8"/>
+  <text x="85" y="561" text-anchor="middle" class="sd">Fix the</text>
+  <text x="85" y="579" text-anchor="middle" class="sd">scenes named</text>
+  <path class="ln" d="M85,540 L85,475 L168,475"/>
+  <path class="ln" d="M380,598 L380,628"/>
+  <text x="390" y="618" class="lbl">yes</text>
+
+  <!-- S4 Review -->
+  <rect class="st" x="170" y="630" width="420" height="70" rx="10" stroke="#B5651D"/>
+  <rect x="170" y="630" width="8" height="70" rx="4" fill="#B5651D"/>
+  <text x="192" y="658" class="sh" fill="#B5651D">4  Review</text>
+  <text x="192" y="682" class="sb">Automated checks and review agents</text>
+  <path class="ln" d="M380,700 L380,720"/>
+
+  <!-- S5 Render -->
+  <rect class="st" x="170" y="722" width="420" height="70" rx="10" stroke="#C0392B"/>
+  <rect x="170" y="722" width="8" height="70" rx="4" fill="#C0392B"/>
+  <text x="192" y="750" class="sh" fill="#C0392B">5  Render</text>
+  <text x="192" y="774" class="sb">Final video, every render kept</text>
+  <path class="ln" d="M380,792 L380,812"/>
+
+  <!-- Gate 3 -->
+  <polygon points="380,814 470,847 380,880 290,847" fill="#FFF4D6" stroke="#C99A1A" stroke-width="2"/>
+  <text x="380" y="852" text-anchor="middle" class="gt">Approved?</text>
+  <path class="ln" d="M290,847 L152,847"/>
+  <text x="221" y="839" text-anchor="middle" class="lbl">feedback</text>
+  <rect x="20" y="812" width="130" height="70" rx="10" fill="#fff" stroke="#6D4C41" stroke-width="2"/>
+  <text x="85" y="838" text-anchor="middle" font-size="15" font-weight="700" fill="#6D4C41">6  Revise</text>
+  <text x="85" y="858" text-anchor="middle" class="sd">Fix, then</text>
+  <text x="85" y="874" text-anchor="middle" class="sd">render again</text>
+  <path class="ln" d="M85,812 L85,757 L168,757"/>
+  <path class="ln" d="M380,880 L380,910"/>
+  <text x="390" y="900" class="lbl">yes</text>
+
+  <!-- Delivery -->
+  <rect x="270" y="912" width="220" height="44" rx="22" fill="#1E7F4F"/>
+  <text x="380" y="940" text-anchor="middle" class="pill">Delivery</text>
+
+  <!-- Phase bars -->
+  <rect x="602" y="158" width="12" height="542" rx="4" fill="#3B6FD8" opacity="0.25"/>
+  <text transform="translate(630,429) rotate(90)" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#2b4f9e">PREPRODUCTION</text>
+  <rect x="602" y="722" width="12" height="234" rx="4" fill="#C0392B" opacity="0.25"/>
+  <text transform="translate(630,839) rotate(90)" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#8e2a20">PRODUCTION</text>
+</svg>

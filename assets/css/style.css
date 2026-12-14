@@ -469,6 +469,8 @@ body:has(.bento-page) .site-footer { border-top: 2px solid #1b1a17; }
 .ar-45 { aspect-ratio: 4 / 5; }
 .ar-11 { aspect-ratio: 1 / 1; }
 .ar-219 { aspect-ratio: 21 / 9; }
+.ar-pipeline { aspect-ratio: 640 / 980; display: block; background: #fafaf7; }
+a.media-box { cursor: zoom-in; }
 .t-media figcaption { padding: 1rem 1.25rem 1.1rem; }
 .t-media figcaption h3 { margin: 0; font-size: 1.1rem; }
 .t-media figcaption p { margin: .3rem 0 0; color: var(--muted); font-size: .92rem; font-family: var(--serif); }
