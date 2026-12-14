@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Builds: Bespoke Systems | Arshadh Haroon</title>
-  <meta name="description" content="Two bespoke systems in progress by Arshadh Haroon: an offline-first inventory PWA and a zero-hardware fleet tracker.">
+  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, an offline-first inventory PWA and a zero-hardware fleet tracker.">
   <link rel="canonical" href="https://arshadhharoon.is-a.dev/builds/">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Builds: Bespoke Systems | Arshadh Haroon">
-  <meta property="og:description" content="Problem, planned stack and intended outcome for two bespoke systems in progress.">
+  <meta property="og:description" content="What each bespoke system does, its stack and its outcome, built and in progress.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/builds/">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261222">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261223">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -20,7 +20,7 @@
     "url": "https://arshadhharoon.is-a.dev/",
     "email": "mailto:Arshadh.haroon@gmail.com",
     "jobTitle": "Marketer and software builder",
-    "knowsAbout": ["Cloudflare Workers", "Cloudflare D1", "IndexedDB", "MapLibre GL JS", "Workflow automation"]
+    "knowsAbout": ["Remotion", "Cloudflare Workers", "Cloudflare D1", "IndexedDB", "MapLibre GL JS", "Workflow automation"]
   }
   </script>
 </head>
@@ -46,8 +46,25 @@
         <div class="tile t-name span-4 t-page reveal">
           <span class="eyebrow">Bespoke systems</span>
           <h1>Builds</h1>
-          <p class="lead">Two systems I am currently building, each started from a real operational problem. None are finished yet. Every entry covers the problem, the planned stack and the intended outcome, and demos will be added as each one ships.</p>
+          <p class="lead">Systems I have built or am building. Every entry covers what it does, the stack and the outcome, and demos will be added as each one ships.</p>
         </div>
+      </section>
+      <section class="bento builds" id="video-pipeline">
+        <div class="tile span-2 t-info reveal">
+          <span class="tag status">Built</span><span class="tag">Remotion</span><span class="tag">React</span><span class="tag">Whisper</span>
+          <h2>Programmatic Motion Video Pipeline</h2>
+          <dl>
+            <div><dt>What it does</dt><dd>Takes a video from brief to delivery in one session, in six stages: plan, assets, build, review, render and revise. Approval gates follow planning, building and rendering.</dd></div>
+            <div><dt>Stack</dt><dd>Remotion and React for scenes in code, Whisper for word-level voice-over timestamps so every cut lands on a word, code-made SFX, automated checks and read-only review agents.</dd></div>
+            <div><dt>Outcome</dt><dd>Feedback fixes only the scenes named, every render is numbered and kept, and the last approved render is delivered.</dd></div>
+          </dl>
+        </div>
+        <figure class="tile t-media span-2 reveal">
+          <a class="media-box ar-pipeline" href="/assets/img/remotion-pipeline.svg" target="_blank" rel="noopener">
+            <img src="/assets/img/remotion-pipeline.svg" alt="Flowchart of the video pipeline: a brief leads to plan, assets, build, review and render. Approval gates follow plan, build and render; feedback loops back to fix only the scenes named, and the last approved render is delivered." width="660" height="980" loading="lazy">
+          </a>
+          <figcaption><h3>How it works</h3><p>Six stages, three approval gates.</p></figcaption>
+        </figure>
       </section>
       <section class="bento builds" id="inventory-pwa">
         <div class="tile span-2 t-info reveal">
