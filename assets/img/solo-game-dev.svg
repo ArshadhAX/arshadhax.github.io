@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 756" width="660" height="756" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#455A64"/>
+    </marker>
+    <style>
+      .ln { stroke: #455A64; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .sec { font-size: 13px; font-weight: 700; letter-spacing: 1px; fill: #607D8B; }
+      .h { font-size: 14px; font-weight: 700; fill: #1B2631; }
+      .ch { font-size: 15px; font-weight: 700; }
+      .s { font-size: 12.5px; fill: #455A64; }
+      .b { font-size: 12.5px; fill: #2C3E50; }
+      .green { fill: #E8F5E9; stroke: #2E7D32; stroke-width: 2; }
+      .blue { fill: #E3F2FD; stroke: #1565C0; stroke-width: 2; }
+      .amber { fill: #FFF3E0; stroke: #B26A00; stroke-width: 2; stroke-dasharray: 6 4; }
+      .grey { fill: #F5F5F5; stroke: #9E9E9E; stroke-width: 2; stroke-dasharray: 6 4; }
+      .now { fill: #F3E5F5; stroke: #6A1B9A; stroke-width: 3; }
+      .lore { fill: #E0F2F1; stroke: #00695C; stroke-width: 2; }
+      .tool { fill: #FFFDE7; stroke: #9E9D24; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="660" height="756" fill="#FAFAF7"/>
+
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">2D action platformer</text>
+  <text x="20" y="66" font-size="14" fill="#555">Godot 4 and GDScript, built solo. Work in progress.</text>
+
+  <!-- Journey -->
+  <text x="20" y="96" class="sec">THE JOURNEY</text>
+  <rect class="amber" x="20" y="106" width="145" height="60" rx="10"/>
+  <text x="92" y="132" text-anchor="middle" class="h">Haxe prototype</text>
+  <text x="92" y="151" text-anchor="middle" class="s">shelved</text>
+  <rect class="green" x="178" y="106" width="145" height="60" rx="10"/>
+  <text x="250" y="132" text-anchor="middle" class="h">Move to Godot 4</text>
+  <text x="250" y="151" text-anchor="middle" class="s">rebuilt in GDScript</text>
+  <rect class="blue" x="336" y="106" width="145" height="60" rx="10"/>
+  <text x="408" y="132" text-anchor="middle" class="h">Backbone systems</text>
+  <text x="408" y="151" text-anchor="middle" class="s">packs, saves, skills</text>
+  <rect class="now" x="494" y="106" width="145" height="60" rx="10"/>
+  <text x="566" y="123" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1" style="fill:#6A1B9A">WE ARE HERE</text>
+  <text x="566" y="141" text-anchor="middle" class="h">Mechanics</text>
+  <text x="566" y="158" text-anchor="middle" class="s">in a greybox stage</text>
+  <path class="ln" d="M165,136 L176,136"/>
+  <path class="ln" d="M323,136 L334,136"/>
+  <path class="ln" d="M481,136 L492,136"/>
+
+  <path class="ln" d="M566,166 L566,186 L92,186 L92,204"/>
+  <rect class="grey" x="20" y="206" width="145" height="50" rx="10"/>
+  <text x="92" y="228" text-anchor="middle" class="h">Enemies</text>
+  <text x="92" y="246" text-anchor="middle" class="s">the first real enemy</text>
+  <rect class="grey" x="178" y="206" width="145" height="50" rx="10"/>
+  <text x="250" y="228" text-anchor="middle" class="h">Levels</text>
+  <text x="250" y="246" text-anchor="middle" class="s">zones and rooms</text>
+  <rect class="grey" x="336" y="206" width="145" height="50" rx="10"/>
+  <text x="408" y="228" text-anchor="middle" class="h">Story</text>
+  <text x="408" y="246" text-anchor="middle" class="s">cutscenes, dialogue</text>
+  <path class="ln" d="M165,231 L176,231"/>
+  <path class="ln" d="M323,231 L334,231"/>
+
+  <!-- How it fits -->
+  <text x="20" y="296" class="sec">HOW IT FITS TOGETHER</text>
+
+  <rect class="lore" x="20" y="308" width="190" height="272" rx="10"/>
+  <text x="32" y="333" class="ch" style="fill:#00695C">Lore and design</text>
+  <text x="32" y="360" class="b">• World bible in an</text>
+  <text x="44" y="377" class="b">Obsidian vault</text>
+  <text x="32" y="399" class="b">• Characters, places,</text>
+  <text x="44" y="416" class="b">factions and timeline</text>
+  <text x="32" y="438" class="b">• Custom Claude helpers</text>
+  <text x="44" y="455" class="b">for character sheets,</text>
+  <text x="44" y="472" class="b">dialogue, story checks</text>
+  <text x="32" y="494" class="b">• Drafts stay drafts</text>
+  <text x="44" y="511" class="b">until I settle them</text>
+
+  <rect class="green" x="235" y="308" width="190" height="272" rx="10"/>
+  <text x="247" y="333" class="ch" style="fill:#2E7D32">The game</text>
+  <text x="247" y="360" class="b">• Player moveset,</text>
+  <text x="259" y="377" class="b">built and tested</text>
+  <text x="247" y="399" class="b">• Run, jump, wall moves,</text>
+  <text x="259" y="416" class="b">dash and ledge grab</text>
+  <text x="247" y="438" class="b">• Strikes, a magnetism</text>
+  <text x="259" y="455" class="b">power, stamina,</text>
+  <text x="259" y="472" class="b">guard and parry</text>
+  <text x="247" y="494" class="b">• Backbone ready for</text>
+  <text x="259" y="511" class="b">expansion packs and</text>
+  <text x="259" y="528" class="b">a second character</text>
+  <text x="247" y="550" class="b">• Greybox test stages</text>
+
+  <rect class="tool" x="450" y="308" width="190" height="272" rx="10"/>
+  <text x="462" y="333" class="ch" style="fill:#827717">Tools and art</text>
+  <text x="462" y="360" class="b">• Levels drawn in LDtk</text>
+  <text x="462" y="382" class="b">• Level design tool</text>
+  <text x="474" y="399" class="b">checks routes against</text>
+  <text x="474" y="416" class="b">the player's real reach</text>
+  <text x="462" y="438" class="b">• Art library with</text>
+  <text x="474" y="455" class="b">licences tracked</text>
+  <text x="462" y="477" class="b">• Pixel art on a 32 px</text>
+  <text x="474" y="494" class="b">grid at 960x540</text>
+
+  <path class="ln" d="M210,444 L233,444"/>
+  <path class="ln" d="M450,444 L427,444"/>
+
+  <!-- Testing -->
+  <path class="ln" d="M330,580 L330,608"/>
+  <rect class="green" x="20" y="610" width="620" height="60" rx="10"/>
+  <text x="330" y="635" text-anchor="middle" class="h">Tested headless</text>
+  <text x="330" y="655" text-anchor="middle" class="s">44 unit tests, plus bots that play the stages and save a report every run</text>
+
+  <!-- Next -->
+  <rect class="grey" x="20" y="690" width="620" height="46" rx="10"/>
+  <text x="330" y="718" text-anchor="middle" class="b"><tspan font-weight="700">Next up:</tspan> playtest the feel by hand, then build the first real enemy</text>
+</svg>
