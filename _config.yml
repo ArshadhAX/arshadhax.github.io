@@ -1,0 +1,3 @@
+# GitHub Pages only: skip these folders. Cloudflare ignores this file (see .assetsignore).
+exclude:
+  - showcase/
