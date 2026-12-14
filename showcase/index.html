@@ -40,11 +40,15 @@
         Graphic:
           <img src="/assets/img/NAME.webp" alt="Describe the image" width="1600" height="900" loading="lazy">
 
+        Videos live in the Cloudflare R2 bucket "portfolio-videos", not in this repo.
+        Upload: cf r2 objects put video/NAME.mp4 --bucket-name portfolio-videos --file PATH --content-type video/mp4
+        Keep the bucket under 10 GB to stay in R2's free tier.
+
         Video (short loop, silent):
-          <video src="/assets/video/NAME.mp4" poster="/assets/img/NAME-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+          <video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/NAME.mp4" poster="/assets/img/NAME-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
 
         Video (with controls and sound):
-          <video src="/assets/video/NAME.mp4" poster="/assets/img/NAME-poster.webp" controls playsinline preload="metadata"></video>
+          <video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/NAME.mp4" poster="/assets/img/NAME-poster.webp" controls playsinline preload="metadata"></video>
 
         The shape of each tile is set by its ar-* class (ar-169, ar-45, ar-11, ar-219).
       -->
