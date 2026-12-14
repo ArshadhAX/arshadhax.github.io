@@ -491,3 +491,13 @@ a.media-box { cursor: zoom-in; }
   .t-tall .media-box { aspect-ratio: 4 / 5; flex: none; min-height: 0; }
   .t-sq:last-child:nth-child(odd) { grid-column: span 2; }
 }
+.ar-916 { aspect-ratio: 9 / 16; }
+.media-box video { background: #1b1a17; }
+.ar-169 video, .ar-916 video { object-fit: contain; }
+@media (min-width: 640px) { .bento.bento-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .bento.bento-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.bento-5 .t-media figcaption { padding: .8rem .9rem .9rem; }
+.bento-5 .t-media figcaption h3 { font-size: .98rem; }
+.t-media figcaption p { overflow-wrap: anywhere; }
+.t-media figcaption .cap-meta { margin: 0 0 .4rem; font-family: var(--mono); font-size: .68rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.t-media figcaption .cap-note { font-size: .8rem; font-style: italic; }
