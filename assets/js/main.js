@@ -1,6 +1,14 @@
 (() => {
   "use strict";
 
+  // Showcase lives on Cloudflare only: GitHub Pages skips it (see _config.yml),
+  // so remove its nav links there instead of linking to a 404.
+  if (location.hostname.endsWith("github.io")) {
+    document.querySelectorAll('a[href^="/showcase"]').forEach((a) => {
+      (a.closest("li") || a).remove();
+    });
+  }
+
   // Mobile menu
   const toggle = document.querySelector(".nav-toggle");
   const links = document.getElementById("nav-links");
