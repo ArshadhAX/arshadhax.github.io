@@ -11,7 +11,7 @@
   <meta property="og:title" content="Builds: Bespoke Systems | Arshadh Haroon">
   <meta property="og:description" content="What each bespoke system does, its stack and its outcome, built and in progress.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/builds/">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261231">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20270101">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -84,51 +84,45 @@
         </figure>
       </section>
       <section class="bento builds" id="job-application-assistant">
-        <div class="tile span-2 t-info reveal">
-          <span class="tag status">Built</span><span class="tag">Claude</span><span class="tag">Python</span><span class="tag">Google Sheets</span>
-          <h2>Job Application Assistant</h2>
-          <dl>
-            <div><dt>What it does</dt><dd>Daily bots read new posts from job boards, remote job sites and forwarded Telegram screenshots. They score each role against my base CVs, and for strong matches build a tailored CV, find how to apply and draft a cover email.</dd></div>
-            <div><dt>Stack</dt><dd>Claude scheduled tasks, one per source. Python scripts handle fetching, deduping and building Word and PDF CVs; Claude reads the adverts, scores and writes. Results land in Google Sheets.</dd></div>
-            <div><dt>Outcome</dt><dd>Each morning brings a sheet of ranked roles with a ready CV and email for every strong match. A checker fails any CV that adds a number, date or title not in the base CV, and nothing is ever sent automatically.</dd></div>
-          </dl>
-        </div>
-        <figure class="tile t-media span-2 reveal">
-          <a class="media-box ar-jobs" href="/assets/img/job-application-assistant.svg" target="_blank" rel="noopener">
-            <img src="/assets/img/job-application-assistant.svg" alt="Flowchart of the job application assistant: job boards, remote job sites and Telegram screenshots feed a daily run. New posts are filtered, read and scored; under 50% is dropped, 50 to 59% is listed only, and 60% and up gets a tailored CV that must pass verification, an apply route and a cover email. Rows go to Google Sheets, and I review and apply by hand." width="660" height="1170" loading="lazy">
-          </a>
-          <figcaption><h3>How it works</h3><p>Eight steps, and a human sends every application.</p></figcaption>
-        </figure>
-        <figure class="tile t-media span-2 reveal">
-          <a class="media-box ar-shot" href="/assets/img/job-assistant-roles.webp" target="_blank" rel="noopener">
-            <img src="/assets/img/job-assistant-roles.webp" alt="Roles screen: a list of roles ranked by match score beside one open role, showing a 75% match, the reason for the score, the closing date, a tailored CV marked ready, and each requirement ticked with a matching line from the CV. Company names are blurred." width="1920" height="1200" loading="lazy">
-          </a>
-          <figcaption><h3>Ranked roles</h3><p>Each role shows its score, the reason for it, and the CV line behind every requirement it meets.</p></figcaption>
-        </figure>
-        <figure class="tile t-media span-2 reveal">
-          <a class="media-box ar-shot" href="/assets/img/job-assistant-cv-check.webp" target="_blank" rel="noopener">
-            <img src="/assets/img/job-assistant-cv-check.webp" alt="CV check screen: a tailored CV passes with one warning about a word that is not on the base CV. Below, the base and tailored CVs sit side by side with removed text in red and added text in green. Company names are blurred." width="1920" height="1200" loading="lazy">
-          </a>
-          <figcaption><h3>CV check</h3><p>The tailored CV beside the base CV, line by line, with anything new flagged for me to read.</p></figcaption>
-        </figure>
-        <figure class="tile t-media t-sq reveal">
-          <a class="media-box ar-shot-phone" href="/assets/img/job-assistant-phone-list.webp" target="_blank" rel="noopener">
-            <img src="/assets/img/job-assistant-phone-list.webp" alt="Phone view of the role list: today's new roles with match scores and closing dates, and roles below 60% listed separately for information. Company names are blurred." width="780" height="1688" loading="lazy">
-          </a>
-          <figcaption><h3>On the phone</h3><p>New roles, best match first.</p></figcaption>
-        </figure>
-        <figure class="tile t-media t-sq reveal">
-          <a class="media-box ar-shot-phone" href="/assets/img/job-assistant-phone-role.webp" target="_blank" rel="noopener">
-            <img src="/assets/img/job-assistant-phone-role.webp" alt="Phone view of one role: buttons to mark it new, reviewed, applied or skipped, a 75% match score, the closing date, a job summary and the reason for the score. The company name is blurred." width="780" height="1688" loading="lazy">
-          </a>
-          <figcaption><h3>One role</h3><p>Score, deadline and status.</p></figcaption>
-        </figure>
-        <figure class="tile t-media span-2 reveal">
-          <a class="media-box ar-shot" href="/assets/img/job-assistant-history.webp" target="_blank" rel="noopener">
-            <img src="/assets/img/job-assistant-history.webp" alt="Run history screen: the last 14 days in a list, with one day open showing, for TopJobs, Remote and Telegram, when each run finished and how many posts were found, left out and added, and how many CVs were made." width="1920" height="1200" loading="lazy">
-          </a>
-          <figcaption><h3>Run history</h3><p>What each source found, left out and added, day by day.</p></figcaption>
-        </figure>
+        <article class="tile span-4 t-info t-case reveal">
+          <div class="case-top">
+            <div class="case-text">
+              <span class="tag status">Built</span><span class="tag">Claude</span><span class="tag">Python</span><span class="tag">Google Sheets</span>
+              <h2>Job Application Assistant</h2>
+              <dl>
+                <div><dt>What it does</dt><dd>Daily bots read new posts from job boards, remote job sites and forwarded Telegram screenshots. They score each role against my base CVs, and for strong matches build a tailored CV, find how to apply and draft a cover email.</dd></div>
+                <div><dt>Stack</dt><dd>Claude scheduled tasks, one per source. Python scripts handle fetching, deduping and building Word and PDF CVs; Claude reads the adverts, scores and writes. Results land in Google Sheets.</dd></div>
+                <div><dt>Outcome</dt><dd>Each morning brings a sheet of ranked roles with a ready CV and email for every strong match. A checker fails any CV that adds a number, date or title not in the base CV, and nothing is ever sent automatically.</dd></div>
+              </dl>
+            </div>
+            <figure class="shot case-flow">
+              <a href="/assets/img/job-application-assistant.svg" target="_blank" rel="noopener"><img src="/assets/img/job-application-assistant.svg" alt="Flowchart of the job application assistant: job boards, remote job sites and Telegram screenshots feed a daily run. New posts are filtered, read and scored; under 50% is dropped, 50 to 59% is listed only, and 60% and up gets a tailored CV that must pass verification, an apply route and a cover email. Rows go to Google Sheets, and I review and apply by hand." width="660" height="1170" loading="lazy"></a>
+              <figcaption><strong>How it works</strong> Eight steps, and a human sends every application.</figcaption>
+            </figure>
+            <figure class="shot case-lead">
+              <a href="/assets/img/job-assistant-roles.webp" target="_blank" rel="noopener"><img src="/assets/img/job-assistant-roles.webp" alt="Roles screen: a list of roles ranked by match score beside one open role, showing a 75% match, the reason for the score, the closing date, a tailored CV marked ready, and each requirement ticked with a matching line from the CV. Company names are blurred." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Ranked roles</strong> Each role shows its score, the reason for it, and the CV line behind every requirement it meets.</figcaption>
+            </figure>
+          </div>
+          <div class="case-shots">
+            <figure class="shot shot-a">
+              <a href="/assets/img/job-assistant-cv-check.webp" target="_blank" rel="noopener"><img src="/assets/img/job-assistant-cv-check.webp" alt="CV check screen: a tailored CV passes with one warning about a word that is not on the base CV. Below, the base and tailored CVs sit side by side with removed text in red and added text in green. Company names are blurred." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>CV check</strong> The tailored CV beside the base CV, line by line, with anything new flagged for me to read.</figcaption>
+            </figure>
+            <figure class="shot shot-b">
+              <a href="/assets/img/job-assistant-history.webp" target="_blank" rel="noopener"><img src="/assets/img/job-assistant-history.webp" alt="Run history screen: the last 14 days in a list, with one day open showing, for TopJobs, Remote and Telegram, when each run finished and how many posts were found, left out and added, and how many CVs were made." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Run history</strong> What each source found, left out and added, day by day.</figcaption>
+            </figure>
+            <figure class="shot shot-phone">
+              <a href="/assets/img/job-assistant-phone-list.webp" target="_blank" rel="noopener"><img src="/assets/img/job-assistant-phone-list.webp" alt="Phone view of the role list: today's new roles with match scores and closing dates, and roles below 60% listed separately for information. Company names are blurred." width="780" height="1688" loading="lazy"></a>
+              <figcaption><strong>On the phone</strong> New roles, best match first.</figcaption>
+            </figure>
+            <figure class="shot shot-phone">
+              <a href="/assets/img/job-assistant-phone-role.webp" target="_blank" rel="noopener"><img src="/assets/img/job-assistant-phone-role.webp" alt="Phone view of one role: buttons to mark it new, reviewed, applied or skipped, a 75% match score, the closing date, a job summary and the reason for the score. The company name is blurred." width="780" height="1688" loading="lazy"></a>
+              <figcaption><strong>One role</strong> Score, deadline and status.</figcaption>
+            </figure>
+          </div>
+        </article>
       </section>
       <section class="bento builds" id="website-concept-builder">
         <div class="tile span-2 t-info reveal">
