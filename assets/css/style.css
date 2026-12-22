@@ -476,6 +476,9 @@ body:has(.bento-page) .site-footer { border-top: 2px solid #1b1a17; }
 .ar-game { aspect-ratio: 660 / 756; display: block; background: #fafaf7; }
 .ar-sandbox { aspect-ratio: 660 / 836; display: block; background: #fafaf7; }
 .ar-model { aspect-ratio: 660 / 980; display: block; background: #fafaf7; }
+.ar-shot { aspect-ratio: 16 / 10; display: block; background: #131315; }
+.ar-shot-phone { aspect-ratio: 780 / 1000; display: block; background: #131315; }
+.ar-shot-phone img { object-position: top; }
 a.media-box { cursor: zoom-in; }
 .t-media figcaption { padding: 1rem 1.25rem 1.1rem; }
 .t-media figcaption h3 { margin: 0; font-size: 1.1rem; }
