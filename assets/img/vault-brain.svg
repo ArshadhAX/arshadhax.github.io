@@ -16,7 +16,7 @@
 
   <rect width="660" height="840" fill="#FAFAF7"/>
 
-  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Obsidian idea inbox</text>
+  <text x="20" y="40" font-size="24" font-weight="700" fill="#111">Vault Brain</text>
   <text x="20" y="66" font-size="14" fill="#555">Claude reads and writes Obsidian vaults through local MCP servers.</text>
 
   <!-- Triggers -->

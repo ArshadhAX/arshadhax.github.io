@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Builds: Bespoke Systems | Arshadh Haroon</title>
-  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, an Obsidian idea inbox, a job application assistant, a website concept builder, an AI tool sandbox, an offline-first inventory PWA and a zero-hardware fleet tracker.">
+  <meta name="description" content="Bespoke systems by Arshadh Haroon: a programmatic motion video pipeline, Vault Brain for Obsidian, a job application assistant, a website concept builder, an AI tool sandbox, an offline-first inventory PWA and a zero-hardware fleet tracker.">
   <link rel="canonical" href="https://arshadhharoon.is-a.dev/builds/">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Builds: Bespoke Systems | Arshadh Haroon">
   <meta property="og:description" content="What each bespoke system does, its stack and its outcome, built and in progress.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/builds/">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20270102">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20270103">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,22 +66,63 @@
           <figcaption><h3>How it works</h3><p>Six stages, three approval gates.</p></figcaption>
         </figure>
       </section>
-      <section class="bento builds" id="obsidian-idea-inbox">
-        <div class="tile span-2 t-info reveal">
-          <span class="tag status">Built</span><span class="tag">Claude</span><span class="tag">MCP</span><span class="tag">Obsidian</span><span class="tag">Node</span>
-          <h2>Obsidian Idea Inbox</h2>
-          <dl>
-            <div><dt>What it does</dt><dd>Turns videos, images, audio and text dropped into an inbox into categorised idea notes in Obsidian, either step by step in a Claude session or headless once a day. Thinking skills then brainstorm and flesh out ideas from the notes.</dd></div>
-            <div><dt>Stack</dt><dd>A local MCP server in Node with nine note tools, one server per vault. whisper.cpp, faster-whisper and ffmpeg for transcripts and frames, and Windows Task Scheduler for the daily run.</dd></div>
-            <div><dt>Outcome</dt><dd>The inbox empties itself into searchable notes. The daily run skips files it has already done, is limited to approved tools and paths, and rolls back any batch that fails its tests.</dd></div>
-          </dl>
-        </div>
-        <figure class="tile t-media span-2 reveal">
-          <a class="media-box ar-vault" href="/assets/img/obsidian-idea-inbox.svg" target="_blank" rel="noopener">
-            <img src="/assets/img/obsidian-idea-inbox.svg" alt="Flowchart of the Obsidian idea inbox: a Claude session or a daily schedule processes an inbox of videos, images, audio and text. The interactive path transcribes, analyses, writes idea notes and updates indexes; the headless path dedupes, transcribes, runs Claude with locked-down tools and rolls back if tests fail. Both, plus thinking skills, read and write notes through a local MCP server per Obsidian vault." width="660" height="840" loading="lazy">
-          </a>
-          <figcaption><h3>How it works</h3><p>Two ways in, one MCP server per vault.</p></figcaption>
-        </figure>
+      <section class="bento builds" id="vault-brain">
+        <article class="tile span-4 t-info t-case case-vault reveal">
+          <div class="case-top">
+            <div class="case-text">
+              <span class="tag status">Built</span><span class="tag">Claude</span><span class="tag">MCP</span><span class="tag">Obsidian</span><span class="tag">Node</span>
+              <h2>Vault Brain</h2>
+              <dl>
+                <div><dt>What it does</dt><dd>Turns videos, images, audio and text dropped into an inbox into categorised idea notes in Obsidian, either step by step in a Claude session or headless once a day. Thinking skills then brainstorm and flesh out ideas from the notes, and a web interface shows each batch for review.</dd></div>
+                <div><dt>Stack</dt><dd>A local MCP server in Node with nine note tools, one server per vault. whisper.cpp, faster-whisper and ffmpeg for transcripts and frames, and Windows Task Scheduler for the daily run.</dd></div>
+                <div><dt>Outcome</dt><dd>The inbox empties itself into searchable notes. The daily run skips files it has already done, is limited to approved tools and paths, and rolls back any batch that fails its tests.</dd></div>
+              </dl>
+            </div>
+            <div class="case-side">
+              <figure class="shot case-flow">
+                <a href="/assets/img/vault-brain.svg" target="_blank" rel="noopener"><img src="/assets/img/vault-brain.svg" alt="Flowchart of Vault Brain: a Claude session or a daily schedule processes an inbox of videos, images, audio and text. The interactive path transcribes, analyses, writes idea notes and updates indexes; the headless path dedupes, transcribes, runs Claude with locked-down tools and rolls back if tests fail. Both, plus thinking skills, read and write notes through a local MCP server per Obsidian vault." width="660" height="840" loading="lazy"></a>
+                <figcaption><strong>How it works</strong> Two ways in, one MCP server per vault.</figcaption>
+              </figure>
+              <p class="case-note"><strong>About the screenshots</strong> They show the demo version. The businesses, notes and artwork are fictional.</p>
+            </div>
+            <figure class="shot case-lead">
+              <a href="/assets/img/vault-brain-latest-batch.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-latest-batch.webp" alt="Latest batch screen with sample data: two vaults with new notes, one idea highlighted as the one to start with, and a list of campaign ideas, each with a review status." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Latest batch</strong> The newest notes from each vault, with one picked to start with and the reason why.</figcaption>
+            </figure>
+          </div>
+          <div class="case-shots">
+            <figure class="shot shot-a">
+              <a href="/assets/img/vault-brain-idea.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-idea.webp" alt="Idea screen with sample data: a video next to its note, with sections for what it is, why it is interesting, ideas it sparks and an English transcript, plus an Open in Obsidian button." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>One idea</strong> The original video beside what it is, why it is interesting, the ideas it sparks and its transcript.</figcaption>
+            </figure>
+            <figure class="shot shot-b">
+              <a href="/assets/img/vault-brain-library.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-library.webp" alt="Library screen with sample data: a keyword search box, tags with counts, three master pages each built from two or three notes, and a list of notes, newest first." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Library</strong> Search every note by keyword or tag, with master pages that pull related notes together.</figcaption>
+            </figure>
+            <figure class="shot shot-phone">
+              <a href="/assets/img/vault-brain-phone-batch.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-phone-batch.webp" alt="Phone view of the latest batch with sample data: new note counts for two vaults and the idea to start with." width="780" height="1688" loading="lazy"></a>
+              <figcaption><strong>On the phone</strong> The latest batch, ready to review.</figcaption>
+            </figure>
+            <figure class="shot shot-phone">
+              <a href="/assets/img/vault-brain-phone-inbox.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-phone-inbox.webp" alt="Phone view of the inbox with sample data: a field to paste an Instagram link and a quick note form with a title and an idea." width="780" height="1688" loading="lazy"></a>
+              <figcaption><strong>Inbox</strong> Paste a link, jot a note or add files.</figcaption>
+            </figure>
+          </div>
+          <div class="case-row">
+            <figure class="shot">
+              <a href="/assets/img/vault-brain-source-check.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-source-check.webp" alt="Source check screen with sample data: the original video on the left, and on the right the master page that uses it and the finished note." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Source check</strong> Each original beside its finished note.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="/assets/img/vault-brain-run-history.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-run-history.webp" alt="Run history screen with sample data: totals for items found, duplicates skipped, notes filed and batches failed, then each run by date, including one marked failed and rolled back." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Run history</strong> What each run found, skipped and filed, and any batch that was rolled back.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="/assets/img/vault-brain-vault-health.webp" target="_blank" rel="noopener"><img src="/assets/img/vault-brain-vault-health.webp" alt="Vault health screen with sample data: checks for broken links, ambiguous links, lists out of step, note properties and missing captions, each with a count." width="1920" height="1200" loading="lazy"></a>
+              <figcaption><strong>Vault health</strong> A read-only check for broken links and other gaps.</figcaption>
+            </figure>
+          </div>
+        </article>
       </section>
       <section class="bento builds" id="job-application-assistant">
         <article class="tile span-4 t-info t-case reveal">
