@@ -494,11 +494,23 @@ a.media-box { cursor: zoom-in; }
 .ar-169 video, .ar-916 video { object-fit: contain; }
 @media (min-width: 640px) { .bento.bento-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 980px) { .bento.bento-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .bento.bento-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+a.media-box.ar-11, a.media-box.ar-916 { display: block; }
+.media-box.fit { background: #1b1a17; }
+.media-box.fit img { object-fit: contain; }
 .bento-5 .t-media figcaption { padding: .8rem .9rem .9rem; }
 .bento-5 .t-media figcaption h3 { font-size: .98rem; }
 .t-media figcaption p { overflow-wrap: anywhere; }
 .t-media figcaption .cap-meta { margin: 0 0 .4rem; font-family: var(--mono); font-size: .68rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
 .t-media figcaption .cap-note { font-size: .8rem; font-style: italic; }
+
+/* Showcase filter */
+.media-filter { display: flex; flex-wrap: wrap; gap: .6rem; margin: .25rem 0 1rem; }
+.media-filter button { padding: .6rem 1.1rem; border: 1.5px solid #1b1a17; border-radius: 999px; background: transparent; color: #1b1a17; font-family: inherit; font-weight: 600; font-size: .95rem; line-height: 1.2; cursor: pointer; transition: background .2s, color .2s; }
+.media-filter button span { margin-left: .25rem; font-family: var(--mono); font-size: .8rem; }
+.media-filter button:hover { background: #ece4cd; }
+.media-filter button[aria-pressed="true"] { background: #1b1a17; color: #fff; }
+.media-filter[hidden], .bento[hidden], .t-media[hidden] { display: none; }
 
 /* ===== Case card: one build's text, flowchart and screenshots in a single tile ===== */
 .case-top, .case-shots, .case-row, .case-side { display: grid; gap: 1.5rem; }

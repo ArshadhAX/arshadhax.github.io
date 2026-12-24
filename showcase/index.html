@@ -11,7 +11,7 @@
   <meta property="og:title" content="Showcase: Graphics and Video | Arshadh Haroon">
   <meta property="og:description" content="Selected graphics and videos by Arshadh Haroon.">
   <meta property="og:url" content="https://arshadhharoon.is-a.dev/showcase/">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261230">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20270105">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -57,9 +57,16 @@
         <div class="tile t-name span-4 t-page reveal">
           <span class="eyebrow">Graphics and video</span>
           <h1>Showcase</h1>
-          <p class="lead">Video and graphics for freelance clients. Every piece here is mine from concept to final cut: script, design, animation and edit.</p>
+          <p class="lead">Video and graphics for freelance clients. Unless a caption says otherwise, every piece here is mine from concept to final cut: script, design, animation and edit.</p>
         </div>
       </section>
+
+      <!-- Shown by main.js. Tiles are sorted by whether they hold a <video> or an <img>, so new tiles need no extra tags. -->
+      <div class="media-filter" role="group" aria-label="Filter the showcase" data-media-filter hidden>
+        <button type="button" data-show="all" aria-pressed="true">All</button>
+        <button type="button" data-show="video" aria-pressed="false">Videos</button>
+        <button type="button" data-show="img" aria-pressed="false">Images</button>
+      </div>
 
       <section class="bento" aria-label="Featured work">
         <figure class="tile t-media span-4 reveal">
@@ -71,24 +78,15 @@
             <p class="cap-note">Site data shown is illustrative.</p>
           </figcaption>
         </figure>
-        <!-- HIDDEN until graphics are ready
-        <figure class="tile t-media t-tall row-2 reveal">
-          <div class="media-box ar-45"><div class="media-ph"><span>Portrait graphic<br><small>4:5</small></span></div></div>
-          <figcaption><h3>Portrait title</h3><p>One line about this piece.</p></figcaption>
+        <figure class="tile t-media span-4 reveal">
+          <div class="media-box ar-169"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/graphic.mp4" poster="/assets/img/graphic-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Nature Preserve · Product explainer · 16:9 · 40 s</p>
+            <h3>How Is Land Use Changing?</h3>
+            <p>One map carries the whole story: it splits across departments, comes back together as a single view, then runs from 2000 to 2025 to show where the land changed and what a policy would do.</p>
+            <p class="cap-note">Data shown is illustrative.</p>
+          </figcaption>
         </figure>
-        <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
-        </figure>
-        <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
-        </figure>
-        <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
-        </figure>
-        -->
       </section>
 
       <!-- HIDDEN until graphics are ready
@@ -141,28 +139,104 @@
             <p>A three-question decision tree that answers a common client question, "do I need an app?", in under 30 seconds.</p>
           </figcaption>
         </figure>
+        <figure class="tile t-media reveal">
+          <div class="media-box ar-916"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/lost-customer.mp4" poster="/assets/img/lost-customer-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Deployed · Story-led ad · 9:16 · 42 s</p>
+            <h3>Lost Customer</h3>
+            <p>A buyer asks a perfume shop for the price and waits 12 hours for a reply. A running clock shows the sale slipping away.</p>
+          </figcaption>
+        </figure>
+        <figure class="tile t-media reveal">
+          <div class="media-box ar-916"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/move-this-button-opus-5-5.mp4" poster="/assets/img/move-this-button-opus-5-5-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Deployed · 3D explainer · 9:16 · 34 s</p>
+            <h3>Can You Just Move This Button?</h3>
+            <p>A 40-pixel request breaks three pages. A 3D camera move shows why small changes need a plan.</p>
+          </figcaption>
+        </figure>
+        <figure class="tile t-media reveal">
+          <div class="media-box ar-916"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/erp-lifecycle-stepper.mp4" poster="/assets/img/erp-lifecycle-stepper-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Deployed ERP · Product walkthrough · 9:16 · 31 s</p>
+            <h3>Add One Employee</h3>
+            <p>Follows one new hire through five steps, from joining to payday, with a progress line that keeps the viewer oriented.</p>
+          </figcaption>
+        </figure>
+        <figure class="tile t-media reveal">
+          <div class="media-box ar-916"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/late-truck.mp4" poster="/assets/img/late-truck-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Deployed · Scenario ad · 9:16 · 20 s</p>
+            <h3>The Late Delivery</h3>
+            <p>A restaurant's chicken delivery slips to Thursday. The stock alert, backup supplier and approval all play out on one phone screen.</p>
+          </figcaption>
+        </figure>
+        <figure class="tile t-media reveal">
+          <div class="media-box ar-916"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/erp-steps-counter-breakdown.mp4" poster="/assets/img/erp-steps-counter-breakdown-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Deployed ERP · Product walkthrough · 9:16 · 36 s</p>
+            <h3>34 Steps, 0 Re-typing</h3>
+            <p>A counter climbs through every step from a broken chiller to the invoice, so the last number makes the point.</p>
+          </figcaption>
+        </figure>
       </section>
 
-      <!-- HIDDEN until graphics are ready
-      <section class="bento" aria-label="More graphics">
+      <section class="bento bento-3" aria-label="Graphics">
         <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
+          <a class="media-box ar-11" href="/assets/img/hey-boost.webp" target="_blank" rel="noopener"><img src="/assets/img/hey-boost.webp" alt="White product box on a wooden table with the blue and green Hey Boost logo" width="1200" height="1200" loading="lazy"></a>
+          <figcaption>
+            <p class="cap-meta">Hey Boost · Logo and packaging · 1:1</p>
+            <h3>Hey Boost</h3>
+            <p>A chunky block wordmark, shown on a box to test how it holds up as packaging.</p>
+            <p class="cap-note">Concept mockup with placeholder text.</p>
+          </figcaption>
         </figure>
         <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
+          <a class="media-box ar-11" href="/assets/img/cravings-beef-burger.webp" target="_blank" rel="noopener"><img src="/assets/img/cravings-beef-burger.webp" alt="Red and yellow Cravings post for a Classic Beef Burger at Rs. 600" width="1200" height="1200" loading="lazy"></a>
+          <figcaption>
+            <p class="cap-meta">Cravings · Social post · 1:1</p>
+            <h3>Classic Beef Burger</h3>
+            <p>One product, one price and one place to go, in the restaurant's red and yellow.</p>
+          </figcaption>
         </figure>
         <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
-        </figure>
-        <figure class="tile t-media t-sq reveal">
-          <div class="media-box ar-11"><div class="media-ph"><span>Graphic<br><small>1:1</small></span></div></div>
-          <figcaption><h3>Title</h3></figcaption>
+          <a class="media-box ar-11" href="/assets/img/mmc-start-strong.webp" target="_blank" rel="noopener"><img src="/assets/img/mmc-start-strong.webp" alt="Man jumping against a cloudy sky beside the headline Start strong with Morning Mastery" width="1200" height="1200" loading="lazy"></a>
+          <figcaption>
+            <p class="cap-meta">Morning Mastery Challenge · Social ad · 1:1</p>
+            <h3>Start Strong</h3>
+            <p>A campaign ad where the jump carries the energy and the text stays short.</p>
+          </figcaption>
         </figure>
       </section>
-      -->
+
+      <section class="bento bento-3" aria-label="Print, menu and video editing">
+        <figure class="tile t-media t-sq reveal">
+          <a class="media-box ar-916 fit" href="/assets/img/chateau-email.webp" target="_blank" rel="noopener"><img src="/assets/img/chateau-email.webp" alt="Château email page with a lit apartment building at dusk, the Colombo town hall and a rooftop pool" width="1024" height="1730" loading="lazy"></a>
+          <figcaption>
+            <p class="cap-meta">Hardy James · Property email · Portrait</p>
+            <h3>The Château</h3>
+            <p>The opening page of a six-page email for a five-apartment building in Colombo 7.</p>
+            <p class="cap-note">My work here is the layout design.</p>
+          </figcaption>
+        </figure>
+        <figure class="tile t-media t-sq reveal">
+          <a class="media-box ar-916 fit" href="/assets/img/alis-menu.webp" target="_blank" rel="noopener"><img src="/assets/img/alis-menu.webp" alt="Ali's Restaurant menu with a green cover panel, dish lists and food photos" width="1024" height="1448" loading="lazy"></a>
+          <figcaption>
+            <p class="cap-meta">Ali's Restaurant · Menu · Portrait</p>
+            <h3>Ali's Menu</h3>
+            <p>A full restaurant menu on a single page, sorted by course with photos alongside.</p>
+          </figcaption>
+        </figure>
+        <figure class="tile t-media t-sq reveal">
+          <div class="media-box ar-916"><video src="https://pub-8ec9767411414b47b0ccaa858f2017c0.r2.dev/video/mmc-reel.mp4" poster="/assets/img/mmc-reel-poster.webp" controls playsinline preload="metadata"></video></div>
+          <figcaption>
+            <p class="cap-meta">Morning Mastery Challenge · Reel · 9:16 · 22 s</p>
+            <h3>Morning Mastery Reel</h3>
+            <p>Word-by-word captions and icons timed to the presenter's voice.</p>
+            <p class="cap-note">Editing only. I did not film or present this piece.</p>
+          </figcaption>
+        </figure>
+      </section>
 
       <section class="bento" aria-labelledby="cta-title">
         <div class="tile span-4 t-dark t-callout reveal">
@@ -186,6 +260,6 @@
       </ul>
     </div>
   </footer>
-  <script src="/assets/js/main.js?v=20261222" defer></script>
+  <script src="/assets/js/main.js?v=20261224" defer></script>
 </body>
 </html>

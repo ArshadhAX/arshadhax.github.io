@@ -45,6 +45,32 @@
     setMode("before");
   }
 
+  // Showcase filter: all, videos or images
+  const filter = document.querySelector("[data-media-filter]");
+  if (filter) {
+    const buttons = filter.querySelectorAll("[data-show]");
+    const tiles = document.querySelectorAll(".t-media");
+    const count = (kind) => [...tiles].filter((t) => kind === "all" || t.querySelector(kind)).length;
+    const show = (kind) => {
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.show === kind)));
+      tiles.forEach((t) => {
+        t.hidden = kind !== "all" && !t.querySelector(kind);
+        if (t.hidden) t.querySelectorAll("video").forEach((v) => v.pause());
+      });
+      // Hide a section once all its tiles are hidden, so it leaves no gap
+      new Set([...tiles].map((t) => t.closest("section"))).forEach((s) => {
+        s.hidden = !s.querySelector(".t-media:not([hidden])");
+      });
+    };
+    buttons.forEach((b) => {
+      const n = document.createElement("span");
+      n.textContent = count(b.dataset.show);
+      b.append(" ", n);
+      b.addEventListener("click", () => show(b.dataset.show));
+    });
+    filter.hidden = false;
+  }
+
   // Reveal on scroll
   const items = document.querySelectorAll(".reveal");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
