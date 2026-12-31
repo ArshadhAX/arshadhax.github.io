@@ -496,6 +496,10 @@ a.media-box { cursor: zoom-in; }
 @media (min-width: 980px) { .bento.bento-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (min-width: 980px) { .bento.bento-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 a.media-box.ar-11, a.media-box.ar-916 { display: block; }
+/* Several images in one tile: stacked on phones, side by side from 640px */
+.media-set { display: grid; gap: 1.25rem; padding: 1.25rem 1.25rem .25rem; }
+.media-set .media-box { border: 1.5px solid #1b1a17; border-radius: 12px; }
+@media (min-width: 640px) { .media-set { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .media-box.fit { background: #1b1a17; }
 .media-box.fit img { object-fit: contain; }
 .bento-5 .t-media figcaption { padding: .8rem .9rem .9rem; }
